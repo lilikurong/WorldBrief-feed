@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "edition": "china",
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T06:35:09+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-05T19:59:59+00:00",
   "is_underfilled": true,
   "events": [
     {
-      "id": "evt-c2b7b724c1608893516ab1c92126d5aaa77100064de789c761023ebdcbb7fdf3",
-      "title_en": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "summary_en": "Victims were trapped in tunnel after truck blaze in Fujian province ‘produced a large amount of thick smoke’, state media reported Twenty-six people have died after they were trapped in a burning tunnel on an expressway in China when a truck caught fire, state media reported. “A heavy duty semi-trailer truck caught…",
-      "category": "other",
+      "id": "evt-e4c74abc160f4901cae741f7dab934f4af1a4af2ef1c6c2a0962cbb44c7d0440",
+      "title_en": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+      "summary_en": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.…",
+      "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 50,
+      "importance_score": 45,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.886×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 2.1h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.595×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 9.0h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -23,35 +23,60 @@
         {
           "source_id": "guardian_china",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-          "published_at": "2026-12-05T04:28:51+00:00",
+          "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+          "published_at": "2026-12-05T11:00:24+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
         }
       ]
     },
     {
-      "id": "evt-ec29865c383a011611c2436e86aaa129a551edea1f3829520df2bf8bba0c8fd9",
-      "title_en": "Fire breaks out in Chinese traffic tunnel, kills 26",
-      "summary_en": "Truck caught fire at about midnight in Fujian province and spread to other vehicles in tunnel, according to state media.",
+      "id": "evt-8011936bfec92efd51940679d7d94fa78385405584dde92bb5d200aa810097dc",
+      "title_en": "Highway tunnel fire in China kills 26, state media reports",
+      "summary_en": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
       "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 48,
+      "importance_score": 42,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.897×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.448×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 13.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss",
-          "published_at": "2026-12-05T04:42:38+00:00",
+          "source_id": "bbc_world",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-05T06:05:38+00:00",
           "published_precision": "second",
-          "publisher_group": "aljazeera"
+          "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-61a67ad5864a7a607162393757e9f2c545330c80d7b3c44a8f8960bd6a143956",
+      "title_en": "The world's fastest high-speed train completes design finalization",
+      "summary_en": "The world's fastest high-speed train completes design finalization",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 38,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.360×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 17.7h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "cgtn_china",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-05/The-world-s-fastest-high-speed-train-completes-design-finalization-1SCw3msl2Zq/p.html",
+          "published_at": "2026-12-05T02:19:27+00:00",
+          "published_precision": "second",
+          "publisher_group": "cgtn"
         }
       ]
     },
@@ -62,10 +87,10 @@
       "category": "society_health_environment",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 43,
+      "importance_score": 38,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.525×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 11.2h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.242×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 24.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -81,41 +106,16 @@
       ]
     },
     {
-      "id": "evt-fa124a36d6a499f15c0ef68458562bed19ef807695a116f29c4737d5cac87074",
-      "title_en": "Return of the Mac(ron)? Handling the Kremlin, A new reign in Spain, & Beijing’s ‘Dictator Diplomacy’",
-      "summary_en": "Welcome to the World This Week with Gavin Lee. In a week where another European border closes with Russia and Moscow summons the French and British ambasadors; President Macron assesses his presidency and his one regret; Spain’s new leader in waiting outlines his plans for a new era, if the radical right agree; And…",
-      "category": "politics_security",
-      "region": "europe",
-      "sports_tags": [],
-      "importance_score": 43,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.631×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 8.0h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy",
-          "published_at": "2026-12-04T22:36:44+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
       "id": "evt-c97d8a3ed85f39c3ab3709d3ca61bb78297d25a9be7b9336440fc63b2454a6f2",
       "title_en": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
       "summary_en": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 40,
+      "importance_score": 36,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.356×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 17.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.164×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 31.3h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -129,60 +129,16 @@
           "publisher_group": "bbc"
         }
       ]
-    },
-    {
-      "id": "evt-41159314c7eaff89bf391e02dfcf5e7b0b19727c117e821e80291176adde131c",
-      "title_en": "From screen to street: How hit dramas are redrawing China's travel map",
-      "summary_en": "From bustling morning markets in Jinzhou to historic streets in Shanghai, popular Chinese TV dramas are drawing visitors to filming locations across the country. Local food, traditional crafts and city landmarks are attracting tourists, while businesses are finding new opportunities to turn screen popularity into…",
-      "category": "economy_business",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 38,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.379×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 16.8h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_china",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-04/From-screen-to-street-How-hit-dramas-are-redrawing-China-s-travel-map-1SBvdPnEGcw/p.html",
-          "published_at": "2026-12-04T13:47:11+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-134174a5ef0bdf93f34b17da2c0fea5e1b8e3676d5342edc8df3c20db17f3655",
-      "title_en": "Pakistani scholar backs China's bid to host High Seas Treaty HQ",
-      "summary_en": "Pakistani scholar Muhammad Asif Noor has endorsed China's bid to host the permanent High Seas Treaty Secretariat in the coastal city of Xiamen, citing its marine research capacity, funding and institutional support.",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 36,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.298×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 20.9h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_china",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-04/Pakistani-scholar-backs-China-s-bid-to-host-High-Seas-Treaty-HQ-1SBj1SYL7bO/p.html",
-          "published_at": "2026-12-04T09:38:25+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
     }
   ],
   "source_errors": [
     "esa_space_science: HTTP Error 404: Not Found",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168929 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168928 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168924 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168923 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168922 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168921 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168912 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168920 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168919 rejected: stale publication date",
@@ -202,12 +158,17 @@
     "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168899 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168898 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168897 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168890 rejected: stale publication date",
-    "bbc_world: entry https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_world: entry https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_world: entry https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "nasa_news: entry https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/ rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/ rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -229,11 +190,19 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cqm2jvm4dg0mo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/sounds/play/w3ct978n?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/sounds/play/w3ct978m?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/sounds/play/w3ct978l?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -247,6 +216,8 @@
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cy5dw4plzvlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cp9errxl97go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_china: entry https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_china: entry https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -255,18 +226,20 @@
     "bbc_china: entry https://www.bbc.co.uk/news/videos/c6evr2y40v0jo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/videos/cq143gz7mpzeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110 rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026 rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/business/2026/nov/30/you-can-see-a-million-stars-a-tiny-tasmanian-towns-bid-to-become-one-of-australias-only-dark-sky-communities rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/environment/2026/dec/02/100-experts-wargame-collapse-atlantic-meridional-overturning-circulation-amoc-europe-us-climate rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk rejected: stale publication date",
@@ -289,13 +262,16 @@
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates rejected: stale publication date",
@@ -311,7 +287,6 @@
     "guardian_china: entry https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/commentisfree/2026/nov/30/europe-america-ai-destroy-world-china-adapting rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-02/Chinese-mainland-DPP-lacks-sincerity-on-cross-Strait-dialogue-1SxRp6ne3ks/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-02/Experts-Strategic-China-DPRK-ties-key-to-regional-global-stability-1Sy2Cth5Z6g/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-03/Photo-exhibition-marks-75-years-of-Xizang-s-peaceful-liberation-1Syhc7czAOc/p.html rejected: stale publication date",
