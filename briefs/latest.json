@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "edition": "world",
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T06:21:30+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-06T19:59:24+00:00",
   "is_underfilled": false,
   "events": [
     {
-      "id": "evt-0b2df0145c772266d6d78e498b70309789b84c5efec4650eaaf6dddb7911f7f9",
-      "title_en": "US executes Fort Hood shooter by military firing squad",
-      "summary_en": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wounding 32 others, has been executed in a hail of bullets in the first US military firing squad in 81 years. Hasan went… The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "id": "evt-3169d1c12889981cb09751cb4b96853564359f01789423d0447aa7c70c6dafb5",
+      "title_en": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+      "summary_en": "Confidence vote expected within days to determine whether opposition leader can unseat current PM After three decades and two comebacks, is this the end of Netanyahu’s political career? Gadi Eisenkot is set to become Israel’s new prime minister, ousting Benjamin Netanyahu and promising to bring change to a country…",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 57,
+      "importance_score": 52,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.585×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 2; age: 9.3h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.965×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -23,76 +23,185 @@
         {
           "source_id": "guardian_world",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-          "published_at": "2026-12-05T21:03:56+00:00",
+          "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+          "published_at": "2026-12-06T19:22:11+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
-        },
-        {
-          "source_id": "bbc_world",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T21:48:29+00:00",
-          "published_precision": "second",
-          "publisher_group": "bbc"
         }
       ]
     },
     {
-      "id": "evt-0cf9f5ff00203d94002f039f3da77d22b2ed5f671e5e50e2d902fede454621cb",
-      "title_en": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
-      "summary_en": "Tom Athron says Fortnum’s is committed to efforts to protect Equality Act as taskforce launches to support inclusive policies The chief executive of Fortnum & Mason has said he was shocked when businesses responded to Donald Trump’s election by scrapping their diversity initiatives, as he vowed to double down on…",
-      "category": "politics_security",
+      "id": "evt-5fe4b42a956dc6c45026e58bea7223fe2886440a6e4ef6bb429829fb7bec8ca0",
+      "title_en": "Runner hurt in Colombia crash improving, say team",
+      "summary_en": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
+      "category": "other",
       "region": "global",
       "sports_tags": [],
       "importance_score": 52,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.980×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.983×0.20, authority=0.900×0.15, preference=0.000×0.05.",
         "Impact rule: general reporting; independent publisher groups: 1; age: 0.3h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
+          "source_id": "bbc_world",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T19:42:03+00:00",
+          "published_precision": "second",
+          "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-afc9e0ed70494ac772bcb2885c1bdb8209f57b5353dccc210352eeb10cb8275d",
+      "title_en": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+      "summary_en": "The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails Israel politics live – latest updates Benjamin Netanyahu looks set to be ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary…",
+      "category": "politics_security",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 52,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.976×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.4h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
           "source_id": "guardian_world",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
-          "published_at": "2026-12-06T06:00:48+00:00",
+          "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+          "published_at": "2026-12-06T19:34:09+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
         }
       ]
     },
     {
-      "id": "evt-0de6acee2b4c68a465f42c28a89cb99092782a7eff5b6f55d187f746e74b8076",
-      "title_en": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "summary_en": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October. The US ambassador to the UN takes on a new role as the public face of the Trump administration.",
-      "category": "society_health_environment",
+      "id": "evt-77b7944ed9fb7e7563cccb1bb4634c13cca79eb604658ebc2522e299618fef94",
+      "title_en": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "summary_en": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 51,
+      "importance_score": 50,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.310×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 2; age: 20.3h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.979×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.4h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "bbc_world",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-05T10:04:08+00:00",
+          "source_id": "aljazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+          "published_at": "2026-12-06T19:37:35+00:00",
           "published_precision": "second",
-          "publisher_group": "bbc"
-        },
+          "publisher_group": "aljazeera"
+        }
+      ]
+    },
+    {
+      "id": "evt-19b2ced029bf20f3afd17112da99af250a32066cafaa1c765fe7462c92edb681",
+      "title_en": "Why are right-wing parties winning more votes in Europe?",
+      "summary_en": "Vote share for right-wing parties is on the rise across the European Union.",
+      "category": "other",
+      "region": "europe",
+      "sports_tags": [],
+      "importance_score": 49,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.913×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.6h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
         {
           "source_id": "aljazeera",
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
-          "published_at": "2026-12-05T21:46:35+00:00",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+          "published_at": "2026-12-06T18:25:05+00:00",
           "published_precision": "second",
           "publisher_group": "aljazeera"
+        }
+      ]
+    },
+    {
+      "id": "evt-aa6277fbe64c1dc26d9c35a92c4664515dca49009045c7744fb7aaf47df698bc",
+      "title_en": "Business secretary warns against laws to slow AI development",
+      "summary_en": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "category": "economy_business",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.738×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 5.3h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "bbc_business",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-06T14:43:37+00:00",
+          "published_precision": "second",
+          "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-8b0e6aabc89c4cd8ea4626429abb3d47110a86563a9a251a79fb7ff4710c8cc3",
+      "title_en": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+      "summary_en": "Israel's military said on Sunday it had killed the head of Hamas' armed wing, Nafez Sbeih, in an overnight air strike on Gaza City that the militant group said had also killed three ​of its commanders.",
+      "category": "politics_security",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 47,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.824×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 3.4h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike",
+          "published_at": "2026-12-06T16:37:53+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
+        }
+      ]
+    },
+    {
+      "id": "evt-de6b187cb0b7758e53dbbea2990bba776451999fab280657d2e10b55a3ea5085",
+      "title_en": "Israel : Opposition parties devided over how to end Netanyahu's rule",
+      "summary_en": "Nitzan Horowitz, journalist, frmer Israeli Minister of Health and former leader of the Meretz party, is our guest.",
+      "category": "society_health_environment",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 46,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.782×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 4.3h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/israel-opposition-parties-devided-over-how-to-end-netanyahu-s-rule",
+          "published_at": "2026-12-06T15:43:36+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
         }
       ]
     },
@@ -103,10 +212,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 51,
+      "importance_score": 41,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.929×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.3h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.423×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 14.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -122,91 +231,16 @@
       ]
     },
     {
-      "id": "evt-5d12f7645d0e568981c036faff0f0c26af92cf1663dea570c0a45cea4c4b01ba",
-      "title_en": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-      "summary_en": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 50,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.969×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.6h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
-          "published_at": "2026-12-06T05:48:16+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
-      "id": "evt-cfe34b00e51f13fd2505d3b7bba0b443c11efbfdf5c0a91d6073ef8378b3cde8",
-      "title_en": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-      "summary_en": "At least one dead and three others missing, the national emergency services say.",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 50,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.966×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.6h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
-          "published_at": "2026-12-06T05:45:29+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
-      "id": "evt-a257096c6331f7c75cf758cfa89dbae8794f90a40a085017c006c108009e324f",
-      "title_en": "Do you need a back-up bank account? Why millions of people already have one",
-      "summary_en": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-      "category": "economy_business",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 47,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.732×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 5.4h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "bbc_business",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-06T00:57:49+00:00",
-          "published_precision": "second",
-          "publisher_group": "bbc"
-        }
-      ]
-    },
-    {
       "id": "evt-0259d3a3eff2ebf44cee6f7940827f18f524ce610e62661475ab79436b1087ce",
       "title_en": "Iran signals openness to talks with US amid Strait of Hormuz tensions",
       "summary_en": "Iran's Foreign Minister Seyed Abbas Araghchi said on Saturday that diplomatic channels with the United States remained open if Washington demonstrated seriousness about negotiations, according to the official news agency IRNA.",
       "category": "politics_security",
       "region": "north_america",
       "sports_tags": [],
-      "importance_score": 45,
+      "importance_score": 37,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.741×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 5.2h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.337×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 18.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -222,16 +256,16 @@
       ]
     },
     {
-      "id": "evt-99a6bf78a506526fc90e2ce68ef802658aa818068d3f295927a5111800360a27",
-      "title_en": "What can be done to stop Asian hate in the US?",
-      "summary_en": "John C. Yang, President and Executive Director of Asian Americans Advancing Justice discusses the responsibilities society has to stoop the spread of prejudice and violence in American youth.",
-      "category": "politics_security",
-      "region": "asia_pacific",
+      "id": "evt-349b9081fe50d6c748e4ae3674ee9479a93063c48370be407725be6967384590",
+      "title_en": "Thousands march in NYC to honor slain Chinese chef",
+      "summary_en": "Thousands of people rallied in New York City on Saturday, Dec. 5, demanding justice for Liang Jie Cai, a 42-year-old Chinese chef who died following a brutal subway beating.",
+      "category": "society_health_environment",
+      "region": "global",
       "sports_tags": [],
-      "importance_score": 44,
+      "importance_score": 37,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.700×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 6.2h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.318×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 19.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -239,74 +273,49 @@
         {
           "source_id": "cgtn_china",
           "publisher": "CGTN",
-          "url": "https://newsus.cgtn.com/news/2026-12-06/What-can-be-done-to-stop-Asian-hate-in-the-US--1SE3112NWog/p.html",
-          "published_at": "2026-12-06T00:10:38+00:00",
+          "url": "https://newsus.cgtn.com/news/2026-12-06/Thousands-march-in-NYC-to-honor-slain-Chinese-chef--1SE3hkUf4kg/p.html",
+          "published_at": "2026-12-06T00:10:51+00:00",
           "published_precision": "second",
           "publisher_group": "cgtn"
         }
       ]
     },
     {
-      "id": "evt-27ce26c71fca7784bdeee4f40b4381bfb4ba3d8b7b1b8e6450acc52b63ca4423",
-      "title_en": "Emmanuel Macron defends his legacy",
-      "summary_en": "French President Emmanuel Macron is constitutionally barred from a third consecutive term in office, but he said in a recent interview with Time Magazine that he might consider running again in five years’ time. I discussed his legacy and impact with our guest Vivienne Walt. She’s interviewed the president three…",
-      "category": "politics_security",
+      "id": "evt-781f1ab713908c35afef5b14612d6bcf9e861c82003d78b901cd6f55011f676d",
+      "title_en": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "summary_en": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
+      "category": "society_health_environment",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 40,
+      "importance_score": 36,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.453×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 13.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.158×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 32.0h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy",
-          "published_at": "2026-12-05T16:39:25+00:00",
+          "source_id": "un_news",
+          "publisher": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+          "published_at": "2026-12-05T12:00:00+00:00",
           "published_precision": "second",
-          "publisher_group": "france24"
+          "publisher_group": "un_news"
         }
       ]
     },
     {
-      "id": "evt-87a07b4aed90b0174a4cd6533ebbc7af152b00525114c7ee8178b24d5211c7d9",
-      "title_en": "In Nigeria, the economic crisis is forcing corporate workers to turn to street trading",
-      "summary_en": "In Nigeria, economic hardship is forcing many professionals to turn to street trading. In the southern city of Ibadan, one former banker is doing just that - without giving up his corporate attire. Story by Olivia Bizot.",
-      "category": "economy_business",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 39,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.427×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 14.7h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/in-nigeria-the-economic-crisis-is-forcing-corporate-workers-to-turn-to-street-trading",
-          "published_at": "2026-12-05T15:36:37+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
-      "id": "evt-16acf852edb1263466ea077e22e36be00f29d1d499131ff683ad1b0f7e421f00",
-      "title_en": "Artemis III Crew Inspects Orion",
-      "summary_en": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will…",
+      "id": "evt-3b2c86265ffc964379b14313f6d17f0849e2bcf3f196e0481a714c1935464386",
+      "title_en": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "summary_en": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
       "category": "technology_science",
-      "region": "europe",
+      "region": "global",
       "sports_tags": [],
       "importance_score": 35,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.118×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 37.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.106×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 38.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -314,8 +323,8 @@
         {
           "source_id": "nasa_news",
           "publisher": "NASA",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-          "published_at": "2026-12-04T17:19:39+00:00",
+          "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+          "published_at": "2026-12-05T05:05:00+00:00",
           "published_precision": "second",
           "publisher_group": "nasa_news"
         }
@@ -324,6 +333,11 @@
   ],
   "source_errors": [
     "esa_space_science: HTTP Error 404: Not Found",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168936 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168934 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168932 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168931 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168930 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168929 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168928 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168924 rejected: stale publication date",
@@ -346,28 +360,31 @@
     "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168904 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168903 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168900 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168899 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168898 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/11/1168897 rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/ rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/ rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/ rejected: stale publication date",
     "nasa_news: entry https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/ rejected: stale publication date",
     "nasa_news: entry https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/ rejected: stale publication date",
     "nasa_news: entry https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/ rejected: stale publication date",
     "nasa_news: entry https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/ rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -385,20 +402,28 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cm2d975e95wgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/cqr7gj95rxp8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c6x29095xnx0o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/ckj051gz1pm7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cmjwjnxp2jgno?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -416,6 +441,8 @@
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cy5dw4plzvlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cp9errxl97go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_china: entry https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_china: entry https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -426,16 +453,20 @@
     "bbc_china: entry https://www.bbc.co.uk/news/videos/c6evr2y40v0jo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/videos/cq143gz7mpzeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/c63rgpy50x98o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/2026/dec/04/nasa-astronaut-marathon-space rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/04/why-are-we-shy-and-can-we-change-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/books/2026/dec/03/the-best-science-tech-and-nature-books-of-2026 rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/news/2026/dec/03/lightning-strikes-cloud-to-ground-rise-global-heating-study rejected: stale publication date",
@@ -459,11 +490,15 @@
     "guardian_science: entry https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/nov/27/is-russia-about-to-send-a-nuclear-weapon-into-space-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/nov/26/young-people-are-having-less-sex-than-ever-whats-going-on-video rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/sport/2026/dec/04/timur-turlov-world-chess-president-sec-fraud-lawsuit-freedom-holding rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/04/trump-federal-communications-commission rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/technology/2026/dec/02/flock-job-cuts-surveillance-backlash rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/global-development/2026/dec/03/you-could-die-on-your-first-day-the-miners-on-bolivias-mountain-that-eats-men rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs rejected: stale publication date",
@@ -471,6 +506,7 @@
     "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas rejected: stale publication date",
