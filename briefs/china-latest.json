@@ -1,10 +1,35 @@
 {
   "schema_version": 1,
   "edition": "china",
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T12:09:44+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-18T21:41:06+00:00",
   "is_underfilled": true,
   "events": [
+    {
+      "id": "evt-2cafd760b0440b0781bd5341c9f066db854a1a785118a913266a490bd24d4197",
+      "title_en": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary_en": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "category": "society_health_environment",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 51,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.903×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.8h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "bbc_world",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T19:55:02+00:00",
+          "published_precision": "second",
+          "publisher_group": "bbc"
+        }
+      ]
+    },
     {
       "id": "evt-ed03f509ae46797ddbdc8ed398f0247e54d0b55ec894336b5c573e04c49e6bf1",
       "title_en": "Japan announces record defence spending as it tells citizens to prepare for conflict",
@@ -12,10 +37,10 @@
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 51,
+      "importance_score": 43,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.895×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.516×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 11.4h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -37,10 +62,10 @@
       "category": "politics_security",
       "region": "north_america",
       "sports_tags": [],
-      "importance_score": 42,
+      "importance_score": 38,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.464×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 13.3h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.268×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 22.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -56,16 +81,66 @@
       ]
     },
     {
+      "id": "evt-5a85417cae36e9832a45cdcb51ba15bd0f3c973b2f14376196bda30605d23fee",
+      "title_en": "Why El Niño impacts will persist beyond the ocean warming peak",
+      "summary_en": "Why El Niño impacts will persist beyond the ocean warming peak",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 37,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.335×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 18.9h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "cgtn_china",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-18/Why-El-Ni-o-impacts-will-persist-beyond-the-ocean-warming-peak-1SY5gvqcTew/p.html",
+          "published_at": "2026-12-18T02:46:16+00:00",
+          "published_precision": "second",
+          "publisher_group": "cgtn"
+        }
+      ]
+    },
+    {
+      "id": "evt-3a98d3a6ac1c192ae6d4711ae1a448b1bc415d28e6b9565de7b9c51adc0fcf7f",
+      "title_en": "China-U.S. soybean trade rebounds but U.S farmers remain cautious",
+      "summary_en": "China-U.S. soybean trade rebounds but U.S farmers remain cautious",
+      "category": "economy_business",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 36,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.296×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 21.1h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "cgtn_world",
+          "publisher": "CGTN",
+          "url": "https://newsus.cgtn.com/news/2026-12-18/China-U-S-soybean-trade-rebounds-but-U-S-farmers-remain-cautious-1SXXtvd5K7e/p.html",
+          "published_at": "2026-12-18T00:34:50+00:00",
+          "published_precision": "second",
+          "publisher_group": "cgtn"
+        }
+      ]
+    },
+    {
       "id": "evt-5f405fd654180e62bf686b806a974689e8b5f497467fcf648f4bc1f95a54772d",
       "title_en": "US lawmakers vote to ban Chinese vehicle sales until 2042",
       "summary_en": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
       "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 39,
+      "importance_score": 36,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.321×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 19.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.185×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 29.2h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -79,110 +154,10 @@
           "publisher_group": "bbc"
         }
       ]
-    },
-    {
-      "id": "evt-9b714e0e841097f01a9c06849f241d875c5f654d6346e4ebd13ede54f76a88c5",
-      "title_en": "China switches on space hubs to track cosmic junk and stop crashes",
-      "summary_en": "China switches on space hubs to track cosmic junk and stop crashes",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 36,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.253×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 23.8h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_china",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-17/China-switches-on-space-hubs-to-track-cosmic-junk-and-stop-crashes-1SX3JIp8q8o/p.html",
-          "published_at": "2026-12-17T12:21:08+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-06718e9b265a41b3132baeed86213a524ae2b5d1179d390845844b04ef8215d3",
-      "title_en": "Space quest takes center stage at Airshow China 2026",
-      "summary_en": "Space quest takes center stage at Airshow China 2026",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 35,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.218×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 26.4h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_china",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-17/Space-quest-takes-center-stage-at-Airshow-China-2026-1SWSkW23YmQ/p.html",
-          "published_at": "2026-12-17T09:47:24+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-3954c1534c757ca2938499d0596c79fad60e9ef0aac2092c8e4a186da0f2eda2",
-      "title_en": "Young Africans hired to play video games for Chinese players",
-      "summary_en": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
-      "category": "other",
-      "region": "africa",
-      "sports_tags": [],
-      "importance_score": 35,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.135×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 34.7h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "bbc_china",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T01:28:36+00:00",
-          "published_precision": "second",
-          "publisher_group": "bbc"
-        }
-      ]
     }
   ],
   "source_errors": [
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169018 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169017 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169016 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169015 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169013 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169012 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169011 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169009 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169010 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169008 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169007 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169006 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169005 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169003 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169002 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169001 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169000 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168998 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168997 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168996 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168995 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168986 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168994 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168987 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168992 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168993 rejected: stale publication date",
+    "un_news: invalid feed XML: not well-formed (invalid token): line 1, column 0",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury rejected: stale publication date",
@@ -197,8 +172,10 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
-    "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/webb/ghostly-cat-s-head-nebula-lurks-within-sight-of-hubble-and-webb rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -214,11 +191,13 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -248,17 +227,16 @@
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/videos/c69vw2kp21ejo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/environment/2026/dec/16/how-londons-foxes-learned-to-outfox-their-country-cousins-and-urban-rivals rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/environment/2026/dec/16/pigs-animal-welfare-stun-carbon-dioxide-co2-slaughter-fsa rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/13/friends-more-fun-this-christmas-mathematical-explanation rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward rejected: stale publication date",
@@ -269,23 +247,23 @@
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/can-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/nov/23/did-you-solve-it-how-super-mario-explains-renaissance-art rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/nov/23/can-you-solve-it-how-super-mario-explains-renaissance-art rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/10/flu-covid-or-a-mystery-virus-why-is-everyone-ill-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/15/donald-trump-bbc-lawsuit-deposition rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/15/bp-refocus-fossil-fuel-production-predicts-demand-will-rise rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/gallery/2026/dec/15/pilgrims-protesters-and-tea-pickers-photos-of-the-day-tuesday rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates rejected: stale publication date",
@@ -295,7 +273,6 @@
     "guardian_china: entry https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/business/2026/dec/13/burnham-must-be-bold-on-debt-relief-to-rebuild-labour-shattered-credibility-on-development rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/commentisfree/2026/dec/11/world-war-three-history-global-conflicts rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-15/Senior-CPC-official-stresses-advancing-new-type-political-party-system-1STSWKRzU0E/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-16/Chinese-icebreakers-unload-supplies-in-Antarctica-1SUSACI8BDW/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-16/President-Xi-meets-Brazilian-President-Lula-in-Miami-1SU5DzkdWaQ/p.html rejected: stale publication date",
