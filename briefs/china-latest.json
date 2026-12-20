@@ -1,10 +1,35 @@
 {
   "schema_version": 1,
   "edition": "china",
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T11:45:48+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T16:58:32+00:00",
   "is_underfilled": true,
   "events": [
+    {
+      "id": "evt-008132d9a4294584aabc25963c80502da4be34e99b5b51799db741a8fcd7240a",
+      "title_en": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+      "summary_en": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly concentrated bleach solution will be injected directly into the tumors of up to 100 patients with…",
+      "category": "society_health_environment",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 49,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.803×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 3.8h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "guardian_science",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+          "published_at": "2026-12-20T13:10:23+00:00",
+          "published_precision": "second",
+          "publisher_group": "guardian"
+        }
+      ]
+    },
     {
       "id": "evt-25ccb5bb50384cb410df1364358467f4313432390e56d7716d3a491a0339a1fe",
       "title_en": "Chinese FM meets Kenyan counterpart",
@@ -12,10 +37,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 41,
+      "importance_score": 39,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.549×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 10.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.406×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 15.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -37,10 +62,10 @@
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 36,
+      "importance_score": 35,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.298×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 21.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.220×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 26.2h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -64,8 +89,8 @@
       "sports_tags": [],
       "importance_score": 35,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.120×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 36.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.089×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 41.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -79,34 +104,16 @@
           "publisher_group": "bbc"
         }
       ]
-    },
-    {
-      "id": "evt-f4794c3496b997fae90ba315728c4bb6f356777522a5b0947f5d5042151af154",
-      "title_en": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "summary_en": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration. China’s Film Bureau, the…",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 35,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.096×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 40.5h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "guardian_china",
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-          "published_at": "2026-12-18T19:13:43+00:00",
-          "published_precision": "second",
-          "publisher_group": "guardian"
-        }
-      ]
     }
   ],
   "source_errors": [
+    "france24: invalid feed XML: not well-formed (invalid token): line 10, column 92",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169035 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169034 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169032 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169031 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169027 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169025 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169024 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169023 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169019 rejected: stale publication date",
@@ -130,6 +137,10 @@
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169000 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168998 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168997 rejected: stale publication date",
+    "nasa_news: entry https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/ rejected: stale publication date",
+    "nasa_news: entry https://science.nasa.gov/svs/eic-earth-science-technology-office/ rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/ rejected: stale publication date",
+    "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury rejected: stale publication date",
@@ -145,10 +156,13 @@
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -185,6 +199,7 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -238,10 +253,11 @@
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/13/friends-more-fun-this-christmas-mathematical-explanation rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/11/the-guardian-view-on-extending-human-embryo-research-consensus-is-unlikely-but-there-is-a-way-forward rejected: stale publication date",
@@ -256,25 +272,23 @@
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/10/flu-covid-or-a-mystery-virus-why-is-everyone-ill-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/uk-news/2026/dec/18/cornwall-pub-jamaica-inn-daphne-du-maurier-closure-threat-customer-complaint rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/uk-news/gallery/2026/dec/17/ratcliffe-on-soar-uk-last-coal-plant-in-pictures rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/politics/audio/2026/dec/14/andy-burnham-10-year-plan-cost-of-living-podcast rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/commentisfree/picture/2026/dec/14/ben-jennings-andy-burnham-g20-cartoon rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/money/gallery/2026/dec/18/homes-for-sale-festive-shopping-england-scotland-in-pictures rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate rejected: stale publication date",
