@@ -2,20 +2,20 @@
   "schema_version": 1,
   "edition": "world",
   "date": "2026-12-21",
-  "generated_at": "2026-12-20T16:58:32+00:00",
+  "generated_at": "2026-12-20T21:12:56+00:00",
   "is_underfilled": false,
   "events": [
     {
-      "id": "evt-1d7d8859171677516a187989839d72439fd760138bed809d103518b13ef7e054",
-      "title_en": "Trump says US report on election fraud and foreign interference submitted",
-      "summary_en": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign election interference had ⁠been submitted ​in ‌a ‌timely manner. “It is ‌both comprehensive and highly accurate and, it is also, at ‌this…",
+      "id": "evt-c8f23a8f6592ae2f82806400458821f393e40d1a782c30bc0351bfa771742429",
+      "title_en": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+      "summary_en": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “a true Maga warrior”, according to the Donald Trump ally…",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
       "importance_score": 52,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.955×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.8h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.959×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -23,74 +23,99 @@
         {
           "source_id": "guardian_world",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
-          "published_at": "2026-12-20T16:10:12+00:00",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+          "published_at": "2026-12-20T20:29:16+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
         }
       ]
     },
     {
-      "id": "evt-80864e2cc6fb22d93f77a0dd4b4ce442f4a37316b3404afedb3140531eabee3c",
-      "title_en": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary_en": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-      "category": "other",
+      "id": "evt-55adb6eaded08cb02aaebc743174d3b397f14032889f9acc522ad68b2b62b45a",
+      "title_en": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+      "summary_en": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it, prompting fears that it is being axed. It has been 18 months…",
+      "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 52,
+      "importance_score": 51,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.945×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.901×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "bbc_world",
+          "source_id": "guardian_world",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+          "published_at": "2026-12-20T19:24:32+00:00",
+          "published_precision": "second",
+          "publisher_group": "guardian"
+        }
+      ]
+    },
+    {
+      "id": "evt-18f7c2aaab61126c6e59ef8f2c2a604a000ddeb210d28116f6c48e3fb1507dbd",
+      "title_en": "Storm to cause 'problems with Christmas travel' in the US",
+      "summary_en": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 50,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.847×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 2.9h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "bbc_science",
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T15:59:49+00:00",
+          "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T18:20:30+00:00",
           "published_precision": "second",
           "publisher_group": "bbc"
         }
       ]
     },
     {
-      "id": "evt-658f15bf5f3b08ae8e9e5f9744830f80e7146797ba305d89a1ca81395d6b7778",
-      "title_en": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
-      "summary_en": "Series of incidents in Europe signal apparent steep escalation of Moscow’s war on Ukraine beyond the frontline Ukraine launched an attack on the Kerch bridge connecting annexed Crimea to Russia for the second time in three days on Sunday, as a series of incidents elsewhere in Europe strongly indicated that Moscow was…",
+      "id": "evt-5f853c63a9b96f063b6d6ebc570980e1842a90ac27107a3461ec8cec2a4da86a",
+      "title_en": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "summary_en": "France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution authorizing the…",
       "category": "politics_security",
-      "region": "europe",
+      "region": "global",
       "sports_tags": [],
-      "importance_score": 51,
+      "importance_score": 49,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.917×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.5h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.937×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.1h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "guardian_world",
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
-          "published_at": "2026-12-20T15:28:15+00:00",
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+          "published_at": "2026-12-20T20:05:02+00:00",
           "published_precision": "second",
-          "publisher_group": "guardian"
+          "publisher_group": "france24"
         }
       ]
     },
     {
-      "id": "evt-c745d158c0d521525dd7b951739406ee0430468105e2016ce0464ec172167501",
-      "title_en": "Hidden In Plain Sight | True Crime Reports",
-      "summary_en": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years.",
+      "id": "evt-63e68769b42b210009572eebda10e347a11ea79bda490abdc01f733b252cbc61",
+      "title_en": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "summary_en": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
       "category": "society_health_environment",
       "region": "global",
       "sports_tags": [],
       "importance_score": 49,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.944×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.950×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -98,24 +123,24 @@
         {
           "source_id": "aljazeera",
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
-          "published_at": "2026-12-20T15:58:26+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+          "published_at": "2026-12-20T20:19:08+00:00",
           "published_precision": "second",
           "publisher_group": "aljazeera"
         }
       ]
     },
     {
-      "id": "evt-4973ab471e047b6639ed47f04215914dac5a24bf15fe8cc7a1c2aab78b9d1732",
-      "title_en": "India cricket board says funds recovered after bank cyberattack",
-      "summary_en": "Bank of Maharashtra reverses 39.2 million rupees debited from its account during the attack.",
+      "id": "evt-84652de14075c566b5cc98adb5bd31b3b04276a7759bc4082091a0ffa4c39e08",
+      "title_en": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "summary_en": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
       "category": "economy_business",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 46,
+      "importance_score": 48,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.796×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.861×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 2.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -123,10 +148,35 @@
         {
           "source_id": "aljazeera",
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/india-cricket-board-says-funds-recovered-after-bank-cyberattack?traffic_source=rss",
-          "published_at": "2026-12-20T13:01:20+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+          "published_at": "2026-12-20T18:37:44+00:00",
           "published_precision": "second",
           "publisher_group": "aljazeera"
+        }
+      ]
+    },
+    {
+      "id": "evt-efa8b0940a3ed1d726d0c769c3dd928224098b12bf0aef958daa6acffb6d259f",
+      "title_en": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+      "summary_en": "Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under repeated drone…",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 47,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.826×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 3.3h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+          "published_at": "2026-12-20T17:53:47+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
         }
       ]
     },
@@ -137,10 +187,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 44,
+      "importance_score": 42,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.565×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 9.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.442×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 14.1h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -162,10 +212,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 43,
+      "importance_score": 41,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.503×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 11.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.394×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 16.1h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -187,10 +237,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 39,
+      "importance_score": 37,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.406×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 15.6h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.318×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 19.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -206,31 +256,6 @@
       ]
     },
     {
-      "id": "evt-df84d33c0789205aaa1a0a249f97fabd0a09acd10ca035a1cdff4f4ca1ef470a",
-      "title_en": "Houthis threaten to target all Saudi Red Sea ports in retaliation",
-      "summary_en": "Yemen's Houthi group threatened on Saturday to target all Saudi ports along the Red Sea coast, including Jeddah Port, in retaliation for the reported Saudi attack on Yemen's Ras Isa Port.",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 39,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.407×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 15.5h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_world",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-20/Houthis-threaten-to-target-all-Saudi-Red-Sea-ports-in-retaliation-1T1flj9NRQI/p.html",
-          "published_at": "2026-12-20T01:25:56+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
       "id": "evt-36f09a617227a94e5e7c7af4b08d0e47ddb409ae8e594849bb4a2574448de3a6",
       "title_en": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "summary_en": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft,…",
@@ -239,8 +264,8 @@
       "sports_tags": [],
       "importance_score": 35,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.114×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 37.6h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.089×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 41.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -257,7 +282,6 @@
     }
   ],
   "source_errors": [
-    "france24: invalid feed XML: not well-formed (invalid token): line 10, column 92",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169035 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169034 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169032 rejected: stale publication date",
@@ -286,7 +310,9 @@
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169001 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169000 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168998 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1168997 rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/ rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/aeronautics/quantum-communications-first/ rejected: stale publication date",
+    "nasa_news: entry https://www.nasa.gov/image-article/space-station-festivities/ rejected: stale publication date",
     "nasa_news: entry https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/ rejected: stale publication date",
     "nasa_news: entry https://science.nasa.gov/svs/eic-earth-science-technology-office/ rejected: stale publication date",
     "nasa_news: entry https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/ rejected: stale publication date",
@@ -307,7 +333,6 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_world: entry https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -349,6 +374,7 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -358,7 +384,6 @@
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -392,11 +417,16 @@
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/videos/c69vw2kp21ejo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine rejected: stale publication date",
@@ -407,6 +437,8 @@
     "guardian_science: entry https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/13/friends-more-fun-this-christmas-mathematical-explanation rejected: stale publication date",
@@ -422,23 +454,25 @@
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/10/flu-covid-or-a-mystery-virus-why-is-everyone-ill-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/17/labour-cutting-energy-costs rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/commentisfree/2026/dec/17/britain-10-year-plan-andy-burnham-housing-transport-energy-water rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/uk-news/2026/dec/18/cornwall-pub-jamaica-inn-daphne-du-maurier-closure-threat-customer-complaint rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/media/2026/dec/14/kristen-welker-meet-the-press-interview rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/uk-news/gallery/2026/dec/17/ratcliffe-on-soar-uk-last-coal-plant-in-pictures rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/politics/audio/2026/dec/14/andy-burnham-10-year-plan-cost-of-living-podcast rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/commentisfree/picture/2026/dec/14/ben-jennings-andy-burnham-g20-cartoon rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/money/gallery/2026/dec/18/homes-for-sale-festive-shopping-england-scotland-in-pictures rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate rejected: stale publication date",
