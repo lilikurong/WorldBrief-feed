@@ -1,21 +1,46 @@
 {
   "schema_version": 1,
   "edition": "china",
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T13:39:17+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T22:49:07+00:00",
   "is_underfilled": true,
   "events": [
     {
-      "id": "evt-74ccf63ecd2e161b655e321f54a5d3ae3953a4d44a8c0e056f70b420b3971764",
-      "title_en": "Chinese spies thought to have targeted US news site reporting on national security",
-      "summary_en": "Investigation by Hewa Network finds link between attack on The Intercept tip line and Chinese hacking tools Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber…",
+      "id": "evt-3ce7d151b26b22e5a79c058dbecdf5e22f07d7416329b282443661ec3fa2d760",
+      "title_en": "Source of Mers virus cases in China remains unexplained",
+      "summary_en": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.778×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 4.3h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "bbc_china",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T18:28:47+00:00",
+          "published_precision": "second",
+          "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-35d68a9561ad6fcc802516d2e17134ee0ac9723987298a702c5668364cf6f7dd",
+      "title_en": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – as it happened",
+      "summary_en": "Edi Rama tells Reform leader to ‘stop badmouthing my country’ in social media exchange Andy Burnham has said that he despises Westminster’s culture of unattributable briefings. He was speaking as he, again, condemned the briefing against Buckingham Palace from unnamed government sources quoted in a story in the Times…",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 52,
+      "importance_score": 47,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.975×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.732×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 5.4h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -23,49 +48,24 @@
         {
           "source_id": "guardian_china",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-          "published_at": "2026-12-22T13:13:07+00:00",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+          "published_at": "2026-12-22T17:25:09+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
         }
       ]
     },
     {
-      "id": "evt-af612724ebd5cd56ddcfeff39f44bba58f6c4a6d0c5616b89d96c4de157d5061",
-      "title_en": "Is Japan’s $410bn defence overhaul aimed at countering China?",
-      "summary_en": "Tokyo to spend billions on defence as it announces plan amid growing military challenges in the Asia Pacific.",
+      "id": "evt-86f32375dfdf18a869b7ed07af49e08bd88d4636f38d03df7275e9bfddc0de1a",
+      "title_en": "How the Nvidia scandal rattled the US in the AI race with China",
+      "summary_en": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scandal lies a more…",
       "category": "politics_security",
-      "region": "asia_pacific",
+      "region": "global",
       "sports_tags": [],
       "importance_score": 47,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.829×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 3.2h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
-          "published_at": "2026-12-22T10:24:45+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
-      "id": "evt-3b3ac16e5f6f92bca3115c0659a9da25bc560b93c06a242c7e04b865b0c6892d",
-      "title_en": "China: 'Dune: Part Three' cancellations over Dalai Lama mention",
-      "summary_en": "🎥 🇨🇳 #China's premiere of “#Dune: Part Three” was cancelled after the film’s costume designer said an outfit worn by #TimothéeChalamet’s character was inspired by the #DalaiLama.",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 46,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.790×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.1h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.822×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 3.4h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -73,74 +73,24 @@
         {
           "source_id": "france24",
           "publisher": "France 24",
-          "url": "https://www.france24.com/en/video/20261222-china-dune-part-three-cancellations-over-dalai-lama-mention",
-          "published_at": "2026-12-22T09:34:01+00:00",
+          "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+          "published_at": "2026-12-22T19:25:05+00:00",
           "published_precision": "second",
           "publisher_group": "france24"
         }
       ]
     },
     {
-      "id": "evt-e4aded2b62f9b1a792fa825dd937949b146494b870902e61c0fd29e626d941d5",
-      "title_en": "EU 'regrets' adoption of new US chip export restrictions as China vows 'countermeasures'",
-      "summary_en": "After the US Congress approved a bill that would further curb the export of AI chips, China called the move \"egregious in nature\" and vowed to take countermeasures. Meanwhile the European Union expressed regret at the measure which could affect EU manufacturers of chipmaking equipment like ASML. In this edition, we…",
-      "category": "other",
-      "region": "europe",
-      "sports_tags": [],
-      "importance_score": 46,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.785×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.2h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures",
-          "published_at": "2026-12-22T09:27:49+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
-      "id": "evt-58b0fc1ced1fb81d86b1587be439109a26560770fb172be8e085edb417580f7c",
-      "title_en": "MERS cases confirmed in China: Here’s what you need to know",
-      "summary_en": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
-      "category": "society_health_environment",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 45,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.719×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 5.7h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
-          "published_at": "2026-12-22T07:55:59+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
-      "id": "evt-fac8f9e98454330d252133d318ceaf695d3bf529dad55a5cbab4eef96e5a3b17",
+      "id": "evt-7cec8698d21c9562564aa1cd1a7e616d151bb0a655ddb5548f96f4c892be9b31",
       "title_en": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
       "summary_en": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move…",
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 41,
+      "importance_score": 45,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.403×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 15.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.634×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 7.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -149,59 +99,34 @@
           "source_id": "guardian_china",
           "publisher": "The Guardian",
           "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
-          "published_at": "2026-12-21T21:56:24+00:00",
+          "published_at": "2026-12-22T14:55:11+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
         }
       ]
     },
     {
-      "id": "evt-9ddf8395dfbe578eab8a31b4fffa22e68ba97e45b9c445479e8dc7a2bfe87ea7",
-      "title_en": "Chinese vice premier meets Kansai economic delegation from Japan",
-      "summary_en": "Chinese Vice Premier He Lifeng met with members of the business community in Japan's Kansai region on Monday in Beijing.",
-      "category": "economy_business",
+      "id": "evt-c68098c0c532ae56d5fefc0a4b2c7b129f878b6e0684a680e99288850d74faa3",
+      "title_en": "China and EU criticise US move to restrict AI chip exports",
+      "summary_en": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 36,
+      "importance_score": 45,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.258×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 23.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.624×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 8.2h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "cgtn_china",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-21/Chinese-vice-premier-meets-Kansai-economic-delegation-from-Japan-1T3TlIekfpS/p.html",
-          "published_at": "2026-12-21T14:13:18+00:00",
+          "source_id": "bbc_business",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T14:38:28+00:00",
           "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-d4a60d3b007dd5bfff089c10d355c9e814b922cc4ae892db40bdc53387697d5e",
-      "title_en": "China urges US to stop politicizing trade after Senate AI chip bill",
-      "summary_en": "The Chinese Foreign Ministry on Monday voiced firm opposition to the United States' move to tighten export controls on advanced artificial intelligence (AI) chips and related equipment, urging Washington to stop politicizing trade issues.",
-      "category": "technology_science",
-      "region": "north_america",
-      "sports_tags": [],
-      "importance_score": 35,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.233×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 25.2h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_china",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-21/China-urges-US-to-stop-politicizing-trade-after-Senate-AI-chip-bill-1T3Lay2QVpe/p.html",
-          "published_at": "2026-12-21T12:26:10+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
+          "publisher_group": "bbc"
         }
       ]
     }
@@ -226,10 +151,6 @@
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169015 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169013 rejected: stale publication date",
     "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169012 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169011 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169009 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169010 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169008 rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury rejected: stale publication date",
@@ -245,8 +166,10 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -259,7 +182,6 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -272,7 +194,6 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/crd689de186jo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -280,16 +201,10 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -317,26 +232,21 @@
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/14/how-simi-garewals-chatshow-changed-celebrity-interviews-in-india rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/19/what-happened-next-six-people-on-their-life-changing-eclipse-experiences-from-marriage-to-giving-birth rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/13/friends-more-fun-this-christmas-mathematical-explanation rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/10/a-mystery-winter-virus-ultra-processed-foods-milky-way-discoveries-podcast rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/08/world-leaders-wargamed-climate-breakdown-are-we-prepared-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/17/time-travel-is-possible-heres-how-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/did-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
@@ -344,15 +254,14 @@
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/10/flu-covid-or-a-mystery-virus-why-is-everyone-ill-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/08/100-experts-wargamed-climate-breakdown-heres-what-happened rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement rejected: stale publication date",
-    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/16/medicaid-cuts-healthcare-workers rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
@@ -370,8 +279,6 @@
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/world/gallery/2026/dec/15/pilgrims-protesters-and-tea-pickers-photos-of-the-day-tuesday rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-19/China-renews-anti-dumping-duties-on-US-South-Korea-EU-rubber-1T0i9V2ODoA/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-19/China-s-seniors-show-off-their-incredible-fitness-skills-1T06EBSTUhW/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-19/China-releases-probe-results-on-luxury-MPV-brake-pedal-fractures-1T0bwnn7dSw/p.html rejected: stale publication date",
