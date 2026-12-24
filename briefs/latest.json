@@ -2,20 +2,20 @@
   "schema_version": 1,
   "edition": "world",
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T05:16:41+00:00",
+  "generated_at": "2026-12-24T13:26:45+00:00",
   "is_underfilled": false,
   "events": [
     {
-      "id": "evt-4d28212a95a0abaff2e125efcf9b869ca2e1575f2d32e8b7d0cb5b20d2de3a4d",
-      "title_en": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "summary_en": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service SpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use. The restrictions had sparked a dispute involving the Ukrainian… In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity. Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+      "id": "evt-1e65e734fe0d3254c2ed511ccacab4117aa1eab41bbdd537d9a650924f1c79d1",
+      "title_en": "When the US banned Christmas",
+      "summary_en": "Puritans banned all Christmas observances for two decades in Massachusetts and fined revelers who defied it Utter the phrase ‘war on Christmas’ and chances are, you’ll think of secular Scrooges saying happy holidays. But there was a time – in colonial Massachusetts – when a successful anti-Christmas campaign was…",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 64,
+      "importance_score": 52,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.792×0.25, freshness=0.568×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 3; age: 9.8h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.975×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.4h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -23,137 +23,253 @@
         {
           "source_id": "guardian_world",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-          "published_at": "2026-12-23T19:28:27+00:00",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/24/colonial-massachusetts-christmas-ban-history",
+          "published_at": "2026-12-24T13:00:24+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
-        },
+        }
+      ]
+    },
+    {
+      "id": "evt-51888ade63e1620381256bb6bd63e99d06420b3515ee64bd4fbadf05962e19c4",
+      "title_en": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+      "summary_en": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones Zelenskyy calls for two-week Christmas ceasefire Ukraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while…",
+      "category": "politics_security",
+      "region": "europe",
+      "sports_tags": [],
+      "importance_score": 52,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.982×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.3h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "published_at": "2026-12-24T13:07:52+00:00",
+          "published_precision": "second",
+          "publisher_group": "guardian"
+        }
+      ]
+    },
+    {
+      "id": "evt-aa76c750b85fcfc2f794616b49cbea24aed8c815cc7ce931bda003751cfdee6c",
+      "title_en": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "summary_en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "category": "technology_science",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 52,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.967×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.6h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
         {
           "source_id": "bbc_science",
           "publisher": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T23:54:02+00:00",
+          "published_at": "2026-12-24T12:52:12+00:00",
           "published_precision": "second",
           "publisher_group": "bbc"
-        },
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-          "published_at": "2026-12-24T02:10:17+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
         }
       ]
     },
     {
-      "id": "evt-845630baf7b957f18d6084fd75c485407de526807cc5a0cbb05b9d05a92b512a",
-      "title_en": "Record El Nino unleashes deadly South American floods ahead of holidays",
-      "summary_en": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
+      "id": "evt-b1579d2169ac0247dc40eddaf92c5d517bc35e1c265668220f2f05305a3793c8",
+      "title_en": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary_en": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "category": "economy_business",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 51,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.920×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.4h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "bbc_business",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T11:59:46+00:00",
+          "published_precision": "second",
+          "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-bbf1cf0a68070727e16050efd0ff2a67fd3907779328c5aa0656de70f4375f89",
+      "title_en": "How advertising and commerce shaped Christmas traditions",
+      "summary_en": "From Santa to festive soft drinks, analysts say companies helped create customs many see as timeless.",
       "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 59,
+      "importance_score": 50,
       "score_reasons": [
-        "Weighted score: impact=1.000×0.35, coverage=0.000×0.25, freshness=0.639×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: large_disaster; independent publisher groups: 1; age: 7.7h.",
-        "Significance: large_disaster; Reported mass evacuation, displacement or casualties indicate a large immediate threat to public safety."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.973×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.5h."
       ],
-      "importance_text_en": "Rule-based significance: Reported mass evacuation, displacement or casualties indicate a large immediate threat to public safety.",
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
           "source_id": "aljazeera",
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-          "published_at": "2026-12-23T21:32:01+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions?traffic_source=rss",
+          "published_at": "2026-12-24T12:58:09+00:00",
           "published_precision": "second",
           "publisher_group": "aljazeera"
         }
       ]
     },
     {
-      "id": "evt-006b597eecbd7fa5b92f6ce241166fa709c76b0a3619a2a6190f98247c188bf1",
-      "title_en": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
-      "summary_en": "Florent Montaclair arranged prize-giving ceremony at French national assembly attended by senior politicians and top scientists A French professor who awarded himself a medal in what prosecutors claim was a “gigantic hoax” to advance his academic career is to go on trial for alleged forgery and fraud. Florent…",
+      "id": "evt-ce48275c52214912601c57403e06d2b9a62dfdf8ac9bd028ac8921caa8ec4283",
+      "title_en": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "summary_en": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 57,
+      "importance_score": 49,
       "score_reasons": [
-        "Weighted score: impact=1.000×0.35, coverage=0.000×0.25, freshness=0.435×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: nobel_award; independent publisher groups: 1; age: 14.4h.",
-        "Significance: nobel_award; An announced Nobel award recognizes a major contribution with international significance."
-      ],
-      "importance_text_en": "Rule-based significance: An announced Nobel award recognizes a major contribution with international significance.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
-          "published_at": "2026-12-23T14:53:08+00:00",
-          "published_precision": "second",
-          "publisher_group": "guardian"
-        }
-      ]
-    },
-    {
-      "id": "evt-54f6b3c79c218db121bca8686c4cb289a13781e5407d4d8e332bf594d0280689",
-      "title_en": "Severe weather threatens busy US holiday travel",
-      "summary_en": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas. Severe weather threatens record US holiday travel",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 53,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.388×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 2; age: 16.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.820×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 3.4h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "bbc_science",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T12:54:11+00:00",
+          "source_id": "nasa_news",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "published_at": "2026-12-24T10:00:00+00:00",
           "published_precision": "second",
-          "publisher_group": "bbc"
-        },
-        {
-          "source_id": "cgtn_world",
-          "publisher": "CGTN",
-          "url": "https://newsus.cgtn.com/news/2026-12-24/Severe-weather-threatens-record-US-holiday-travel-1T7QPkwAhvq/p.html",
-          "published_at": "2026-12-23T23:15:15+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
+          "publisher_group": "nasa_news"
         }
       ]
     },
     {
-      "id": "evt-aa268c93c1fd5c6bf9ffba6d26aad16d74d2b0cc39ed5493b0cc7bd9583cadd0",
-      "title_en": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "summary_en": "The UN General Assembly on Wednesday appointed Under-Secretary-General Catherine Pollard as caretaker secretary-general upon the recommendation of the Security Council, which failed to agree on a nominee for the post. Catherine Pollard has become the first woman to lead the United Nations, following her appointment by the General Assembly as Caretaker Secretary-General for a two-month period beginning on 1 January 2027.",
+      "id": "evt-e5b31223889f0acb3c0ec95e26dc5ec625c26364509a687ef26f7d5a22f546a6",
+      "title_en": "US: Snowstorms, heavy rain and fierce winds sweep across the country, disrupting holiday travel",
+      "summary_en": "Snowstorms, heavy rain and fierce winds sweeping across the United States were disrupting holiday travel for millions on Wednesday, the busiest day of the year at US airports, with dangerous conditions expected through Christmas Day.",
+      "category": "other",
+      "region": "north_america",
+      "sports_tags": [],
+      "importance_score": 49,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.903×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.8h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel",
+          "published_at": "2026-12-24T11:40:28+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
+        }
+      ]
+    },
+    {
+      "id": "evt-b66805f83b709add33fb5612c43cf5eaa73750d3b6a2a2d6d7bb92e2ba4808dd",
+      "title_en": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "summary_en": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+      "category": "society_health_environment",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.857×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 2.7h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "aljazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+          "published_at": "2026-12-24T10:46:42+00:00",
+          "published_precision": "second",
+          "publisher_group": "aljazeera"
+        }
+      ]
+    },
+    {
+      "id": "evt-6b1a69012753a5954acbcedf5544ad106b312e30935fb7b6978849d642c9fb0a",
+      "title_en": "Bethlehem: Christians fear for their future amid regional tensions",
+      "summary_en": "Bethlehem, in the occupied West Bank, is revered by Christians worldwide as the birthplace of Jesus Christ. But amid worsening security conditions across the Middle East, pilgrims remain scarce and many local Christians say they are considering leaving the city.",
+      "category": "politics_security",
+      "region": "middle_east",
+      "sports_tags": [],
+      "importance_score": 47,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.816×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 3.5h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/video/20261224-bethlehem-christians-fear-for-their-future-amid-regional-tensions",
+          "published_at": "2026-12-24T09:55:54+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
+        }
+      ]
+    },
+    {
+      "id": "evt-4c8c00458d15eba0dabc12eff622cbc1e400d44488ba5b70ccb09d436d8a7e7d",
+      "title_en": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "summary_en": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+      "category": "technology_science",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 45,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.617×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 8.4h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "nasa_news",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+          "published_at": "2026-12-24T05:05:00+00:00",
+          "published_precision": "second",
+          "publisher_group": "nasa_news"
+        }
+      ]
+    },
+    {
+      "id": "evt-93f460e05b40de4f00027eebaeb4545669d7fb7a4aadc66a0f2e969219b98a2a",
+      "title_en": "UN General Assembly appoints Pollard as caretaker secretary-general",
+      "summary_en": "The UN General Assembly on Wednesday appointed Under-Secretary-General Catherine Pollard as caretaker secretary-general upon the recommendation of the Security Council, which failed to agree on a nominee for the post.",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 53,
+      "importance_score": 41,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.369×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 2; age: 17.3h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.502×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 11.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
-        {
-          "source_id": "un_news",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-          "published_at": "2026-12-23T12:00:00+00:00",
-          "published_precision": "second",
-          "publisher_group": "un_news"
-        },
         {
           "source_id": "cgtn_world",
           "publisher": "CGTN",
@@ -165,66 +281,16 @@
       ]
     },
     {
-      "id": "evt-e2f7f0e729dae47e1e6cbcc1d1547f0f5398dfd4414f651473d73c03a35d92b3",
-      "title_en": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
-      "summary_en": "Pakistani airstrikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility. The attacks mark the latest escalation in a conflict that has killed hundreds of civilians since…",
-      "category": "politics_security",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 49,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.947×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.9h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-          "published_at": "2026-12-24T04:19:44+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
-      "id": "evt-f4cdffa320c4858aed73ebbc19f240b3f6ae8b54163a54b20d63bf9e5b6fc341",
-      "title_en": "Can West Africa stay economically united after the Sahel split?",
-      "summary_en": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
-      "category": "economy_business",
-      "region": "africa",
-      "sports_tags": [],
-      "importance_score": 48,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.855×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 2.7h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
-          "published_at": "2026-12-24T02:33:44+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
       "id": "evt-0d50615a3dac04842c015d38f641e2448fc5d975a7b5c52a11b2dc2d13a4885f",
       "title_en": "Cuba on guard amid reports of US planning potential military operation",
       "summary_en": "Cuba on guard amid reports of US planning potential military operation",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 46,
+      "importance_score": 40,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.784×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.2h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.489×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 12.4h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -238,178 +304,10 @@
           "publisher_group": "cgtn"
         }
       ]
-    },
-    {
-      "id": "evt-311e52e893192281cf67aa80424d796fff557dba30599c37e3eb69a4fc8b55f1",
-      "title_en": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "summary_en": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams.…",
-      "category": "technology_science",
-      "region": "north_america",
-      "sports_tags": [],
-      "importance_score": 46,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.684×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 6.6h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "nasa_news",
-          "publisher": "NASA",
-          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-          "published_at": "2026-12-23T22:42:08+00:00",
-          "published_precision": "second",
-          "publisher_group": "nasa_news"
-        }
-      ]
-    },
-    {
-      "id": "evt-c06901a0b11defff8b0586ae9ff0468df3518bf33e67568583148ced2c23ef48",
-      "title_en": "Energy security a key topic at G20",
-      "summary_en": "Energy security a key topic at G20",
-      "category": "politics_security",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 46,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.783×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.2h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_world",
-          "publisher": "CGTN",
-          "url": "https://newsus.cgtn.com/news/2026-12-24/Energy-security-a-key-topic-at-G20-1T7YgEhuDv2/p.html",
-          "published_at": "2026-12-24T01:02:04+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-69a8ca595fcb13438b1c58ccfeaac00d2e2b2243e169323b33e3603e7b6590ce",
-      "title_en": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "summary_en": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon…",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 43,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.492×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 12.3h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "nasa_news",
-          "publisher": "NASA",
-          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-          "published_at": "2026-12-23T17:00:09+00:00",
-          "published_precision": "second",
-          "publisher_group": "nasa_news"
-        }
-      ]
-    },
-    {
-      "id": "evt-858f436c6adacb8f54a50d8181649ba08d802fc5e5758b0cbd967397cdfa7989",
-      "title_en": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
-      "summary_en": "Tensions are high in Bangladesh as former Prime Minister Sheikh Hasina, who fled the country following student protests against her autocratic rule in 2024, announced her desire to return. Violent clashes involving Hasina’s supporters have broken out and leaders of the 2024 July protest movement tell FRANCE 24 they…",
-      "category": "society_health_environment",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 41,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.519×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 11.4h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
-          "published_at": "2026-12-23T17:55:11+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
-      "id": "evt-40f300b82550a31e246cc3f997e56783da82f1def858fee15a3cbe4073b8d935",
-      "title_en": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "summary_en": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-      "category": "economy_business",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 40,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.369×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 17.3h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "un_news",
-          "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-          "published_at": "2026-12-23T12:00:00+00:00",
-          "published_precision": "second",
-          "publisher_group": "un_news"
-        }
-      ]
-    },
-    {
-      "id": "evt-ca8b73e4eb97ad62b98426e351723504ca6decf7da2670c307b2bdfb32cba6eb",
-      "title_en": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "summary_en": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "category": "society_health_environment",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 39,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.294×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 21.2h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "bbc_china",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T08:04:26+00:00",
-          "published_precision": "second",
-          "publisher_group": "bbc"
-        }
-      ]
     }
   ],
   "source_errors": [
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169043 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169042 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169041 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169040 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169038 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169036 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169037 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169026 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169022 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169035 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169034 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169032 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169031 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169027 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169025 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169024 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169023 rejected: stale publication date",
-    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169019 rejected: stale publication date",
-    "nasa_news: entry https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/ rejected: stale publication date",
+    "un_news: invalid feed XML: not well-formed (invalid token): line 1, column 0",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury rejected: stale publication date",
@@ -424,7 +322,11 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -436,8 +338,6 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -449,7 +349,6 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/crd689de186jo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -457,8 +356,11 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -491,12 +393,12 @@
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast rejected: stale publication date",
@@ -508,11 +410,12 @@
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/did-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/can-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/10/flu-covid-or-a-mystery-virus-why-is-everyone-ill-video rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe rejected: stale publication date",
@@ -521,6 +424,9 @@
     "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/news/gallery/2026/dec/22/winter-solstice-stonehenge-mount-semeru-erupts-photos-of-the-day-tuesday rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia rejected: stale publication date",
