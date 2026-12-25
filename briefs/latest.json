@@ -2,20 +2,46 @@
   "schema_version": 1,
   "edition": "world",
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T04:59:46+00:00",
+  "generated_at": "2026-12-25T13:15:35+00:00",
   "is_underfilled": false,
   "events": [
     {
-      "id": "evt-a73dc7d479689b65730f0ab31cd57f41bbb5c84448fa0d210cc664e2f6120744",
-      "title_en": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "summary_en": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "id": "evt-37c635fcf7ae033e8cf0564f358cdd893878642fe5ddf576439c44663e957c64",
+      "title_en": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "summary_en": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 51,
+      "importance_score": 53,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.905×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.7h."
+        "Weighted score: impact=1.000×0.35, coverage=0.000×0.25, freshness=0.232×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: major_conflict; independent publisher groups: 1; age: 25.3h.",
+        "Significance: major_conflict; Reported escalation or a signed ceasefire in a major conflict can change civilian safety and regional security."
+      ],
+      "importance_text_en": "Rule-based significance: Reported escalation or a signed ceasefire in a major conflict can change civilian safety and regional security.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "un_news",
+          "publisher": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+          "published_at": "2026-12-24T12:00:00+00:00",
+          "published_precision": "second",
+          "publisher_group": "un_news"
+        }
+      ]
+    },
+    {
+      "id": "evt-f872ad3321c7ad546914ee4c85cd70c9b80f30fabc3edc40419911ae6eeea5df",
+      "title_en": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "summary_en": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 53,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.989×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.2h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -24,47 +50,47 @@
           "source_id": "bbc_world",
           "publisher": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-25T03:16:22+00:00",
+          "published_at": "2026-12-25T13:03:48+00:00",
           "published_precision": "second",
           "publisher_group": "bbc"
         }
       ]
     },
     {
-      "id": "evt-cf4c3a0c0e2d71bd6209e037921ad4c550774819bf4770e0c896ca27912d6e7b",
-      "title_en": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
-      "summary_en": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other…",
-      "category": "politics_security",
-      "region": "europe",
+      "id": "evt-f96438deda3fc74c8033da9a3dd7c6c04977a30a80b16a73b542600f21d98a3d",
+      "title_en": "Hate compulsory cheer at Christmas? Here’s why science is on your side | Helen Pilcher",
+      "summary_en": "A forced smile might lift a flagging festive spirit, but research tells us it can eventually bring out your inner Scrooge IT’S CHRISTMAS! The season of compulsory cheer, when even the most determined grinch is expected to crack a smile. For me, that means saying “cheese” for the 14th family photo and squealing “Oh,…",
+      "category": "technology_science",
+      "region": "global",
       "sports_tags": [],
       "importance_score": 51,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.891×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 2.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.931×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.2h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "guardian_world",
+          "source_id": "guardian_science",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
-          "published_at": "2026-12-25T02:59:32+00:00",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit",
+          "published_at": "2026-12-25T12:00:52+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
         }
       ]
     },
     {
-      "id": "evt-d5de7a8b09c016021ba967ee443574b1b2efb170a6f32c2a21b21b67bd121986",
-      "title_en": "Christmas Eve flooding hits California’s Bay Area",
-      "summary_en": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+      "id": "evt-9f0e87eb2defe91b1952d1a24d72c2d39906cb3a4ebb5bd40efbc7289a68e717",
+      "title_en": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "summary_en": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
       "category": "society_health_environment",
       "region": "global",
       "sports_tags": [],
       "importance_score": 50,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.966×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.965×0.20, authority=0.750×0.15, preference=0.000×0.05.",
         "Impact rule: general reporting; independent publisher groups: 1; age: 0.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
@@ -73,43 +99,160 @@
         {
           "source_id": "aljazeera",
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-          "published_at": "2026-12-25T04:23:51+00:00",
+          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+          "published_at": "2026-12-25T12:38:55+00:00",
           "published_precision": "second",
           "publisher_group": "aljazeera"
         }
       ]
     },
     {
-      "id": "evt-425b044ca7b454b72ffe1ddd8974f81aa271142929518d29b029b6c676d5d52e",
-      "title_en": "US and China agree to extend trade truce for another six months",
-      "summary_en": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in… The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "category": "economy_business",
-      "region": "north_america",
+      "id": "evt-011ab5f6f23c942f8270d2ac9946c32fa78fead2cdfcab1ce115bd93d7fac4b0",
+      "title_en": "Kyiv, Moscow trade blame over ceasefire violations",
+      "summary_en": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked. Jack Pownall reports.",
+      "category": "politics_security",
+      "region": "global",
       "sports_tags": [],
       "importance_score": 49,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.175×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 2; age: 30.2h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.907×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "guardian_china",
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-          "published_at": "2026-12-23T22:48:12+00:00",
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+          "published_at": "2026-12-25T11:33:43+00:00",
           "published_precision": "second",
-          "publisher_group": "guardian"
-        },
+          "publisher_group": "france24"
+        }
+      ]
+    },
+    {
+      "id": "evt-13e8a8529f81219889098c1287c15f92e17415da93a67b01c8eb0058b8ac85e8",
+      "title_en": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "summary_en": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.752×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 4.9h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
         {
           "source_id": "bbc_business",
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T14:25:11+00:00",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T08:19:46+00:00",
           "published_precision": "second",
           "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-6229ecf335a3ab9df03543367791c1de7b3d1bd48c037a382f9819cdde0e18a3",
+      "title_en": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "summary_en": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living,…",
+      "category": "politics_security",
+      "region": "europe",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.739×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 5.2h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+          "published_at": "2026-12-25T08:00:47+00:00",
+          "published_precision": "second",
+          "publisher_group": "guardian"
+        }
+      ]
+    },
+    {
+      "id": "evt-ecc3ef092cf4f5d6aa6d76de244ecd101e75a635e4e3e51a759f5cbe79a027f0",
+      "title_en": "Trump refuses to rule out military action against Cuba",
+      "summary_en": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of…",
+      "category": "politics_security",
+      "region": "north_america",
+      "sports_tags": [],
+      "importance_score": 47,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.811×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 3.6h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
+          "published_at": "2026-12-25T09:37:54+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
+        }
+      ]
+    },
+    {
+      "id": "evt-8fc967a536e122c5e94773be1d6d25791ee7d1d1f78daf579f18b7f1fccd3b5c",
+      "title_en": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "summary_en": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+      "category": "technology_science",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 45,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.624×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 8.2h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "nasa_news",
+          "publisher": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "published_at": "2026-12-25T05:05:00+00:00",
+          "published_precision": "second",
+          "publisher_group": "nasa_news"
+        }
+      ]
+    },
+    {
+      "id": "evt-d0a4883ec50e9c010d41a0ae511ce29b02accbe557be0d6c9bde3959f79762fe",
+      "title_en": "Christmas is becoming a luxury for too many Africans",
+      "summary_en": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+      "category": "economy_business",
+      "region": "africa",
+      "sports_tags": [],
+      "importance_score": 45,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.742×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 5.2h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "aljazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+          "published_at": "2026-12-25T08:06:18+00:00",
+          "published_precision": "second",
+          "publisher_group": "aljazeera"
         }
       ]
     },
@@ -120,10 +263,10 @@
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 47,
+      "importance_score": 41,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.838×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 3.1h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.520×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 11.3h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -139,127 +282,27 @@
       ]
     },
     {
-      "id": "evt-0753f4edcd941a0a10fa1205b9bffb625a2511be9216d35ff6fcc5e0b41bbf27",
-      "title_en": "A Christmas message from the International Space Station",
-      "summary_en": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
-      "category": "technology_science",
-      "region": "global",
+      "id": "evt-702d62a9198a7d2d670201c5697be7b08df158e1172e364c9f998ef8349e1fc6",
+      "title_en": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "summary_en": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
+      "category": "society_health_environment",
+      "region": "north_america",
       "sports_tags": [],
-      "importance_score": 46,
+      "importance_score": 37,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.776×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.232×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 25.3h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-          "published_at": "2026-12-25T00:36:09+00:00",
+          "source_id": "un_news",
+          "publisher": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+          "published_at": "2026-12-24T12:00:00+00:00",
           "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
-      "id": "evt-8a291f7c13c5bd9488c45cdbaa15da8d82a7fe9eeeef25fdb403982f46f98958",
-      "title_en": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-      "summary_en": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 46,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.651×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 7.4h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "bbc_science",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T21:34:42+00:00",
-          "published_precision": "second",
-          "publisher_group": "bbc"
-        }
-      ]
-    },
-    {
-      "id": "evt-c5fb46d3835eacdf866946aef52d3d4a60339de362f93686e451f48a47a0c00e",
-      "title_en": "Gaza intl. force to begin operations within 3 months, Israeli FM says",
-      "summary_en": "Israeli Foreign Minister Yair Lapid said an international stabilization force is expected to begin operating in Gaza within three months, with disarming Hamas as its first task, Israel's state-owned broadcaster Kan reported on Thursday.",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 46,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.787×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.2h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_world",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-25/Gaza-intl-force-to-begin-operations-within-3-months-Israeli-FM-says-1T9C7GljSda/p.html",
-          "published_at": "2026-12-25T00:50:28+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-40981c28840fa22cef912f4e7ba9e11d6792f4abcceb34eec66abf4533fcc50f",
-      "title_en": "Trump says weighing whether Cuba military action necessary",
-      "summary_en": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
-      "category": "politics_security",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 43,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.648×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 7.5h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-          "published_at": "2026-12-24T21:29:40+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
-      "id": "evt-43b276ed79c44194dafb9e5e616a54b73b5990891b311a2407cc7ceb11f12b43",
-      "title_en": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-      "summary_en": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
-      "category": "politics_security",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 42,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.591×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 9.1h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-          "published_at": "2026-12-24T19:54:09+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
+          "publisher_group": "un_news"
         }
       ]
     },
@@ -270,10 +313,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 39,
+      "importance_score": 37,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.334×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 19.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.207×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 27.3h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -289,36 +332,61 @@
       ]
     },
     {
-      "id": "evt-4c8c00458d15eba0dabc12eff622cbc1e400d44488ba5b70ccb09d436d8a7e7d",
-      "title_en": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "summary_en": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
+      "id": "evt-3beaeeb40146114676955ed5d0322514dc741606bed4e808b46b7aacd043fb6f",
+      "title_en": "Chinese business community opposes US export controls legislation",
+      "summary_en": "The China Council for the Promotion of International Trade (CCPIT) on Thursday expressed firm opposition to the US Congress's passage of the Export Controls Modernization Act of 2026, saying the legislation politicizes and instrumentalizes trade and technology issues and represents another example of US unilateralism…",
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 38,
+      "importance_score": 35,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.251×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 23.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.242×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 24.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "nasa_news",
-          "publisher": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-          "published_at": "2026-12-24T05:05:00+00:00",
+          "source_id": "cgtn_china",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-24/Chinese-business-community-opposes-US-export-controls-legislation-1T8Jm5JRwwU/p.html",
+          "published_at": "2026-12-24T12:40:53+00:00",
           "published_precision": "second",
-          "publisher_group": "nasa_news"
+          "publisher_group": "cgtn"
         }
       ]
     }
   ],
   "source_errors": [
-    "un_news: invalid feed XML: not well-formed (invalid token): line 1, column 0",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169066 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169065 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169064 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169062 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169061 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169060 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169052 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169058 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169057 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169054 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169046 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169045 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169043 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169042 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169041 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169040 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169038 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169036 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169037 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169026 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169022 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169035 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169034 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169032 rejected: stale publication date",
+    "un_news: entry https://news.un.org/feed/view/en/story/2026/12/1169031 rejected: stale publication date",
+    "nasa_news: entry https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/ rejected: stale publication date",
     "nasa_news: entry https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/ rejected: stale publication date",
     "nasa_news: entry https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/ rejected: stale publication date",
-    "nasa_news: entry https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/ rejected: stale publication date",
+    "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury rejected: stale publication date",
@@ -333,8 +401,11 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -370,13 +441,15 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -389,6 +462,7 @@
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_china: entry https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -400,21 +474,23 @@
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/videos/c69vw2kp21ejo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist rejected: stale publication date",
+    "guardian_world: entry https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/18/adverts-raising-awareness-motor-neurone-disease-brutal-reality rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/15/slime-mould-what-can-a-brainless-blob-reveal-about-intelligence-podcast rejected: stale publication date",
@@ -424,10 +500,13 @@
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/can-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/17/time-travel-is-possible-heres-how-video rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/23/christmas-shopping-income-inequality rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit rejected: stale publication date",
@@ -437,6 +516,7 @@
     "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network rejected: stale publication date",
@@ -452,7 +532,6 @@
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/Shannan-A-living-sanctuary-of-wildlife-in-Xizang-1T3BsDFeIeI/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/Spain-s-first-Chinese-film-festival-brings-the-big-screen-to-Madrid-1T55ybMXwbe/p.html rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/What-does-China-eat-on-the-winter-solstice--1T5fe6q2dtS/p.html rejected: stale publication date",
