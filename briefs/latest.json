@@ -2,78 +2,53 @@
   "schema_version": 1,
   "edition": "world",
   "date": "2026-12-27",
-  "generated_at": "2026-12-26T21:29:51+00:00",
+  "generated_at": "2026-12-27T04:47:07+00:00",
   "is_underfilled": false,
   "events": [
     {
-      "id": "evt-adb8f74494170b6bbc4e28c3f60a36143d679dca47c4264c6540d5a7d20e659d",
-      "title_en": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "summary_en": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to the territory's health ministry. The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+      "id": "evt-558c48b51f2cdd18841d60869212d65c89cf4344ebade6ea42fd77741aa68462",
+      "title_en": "At least 14 die in retirement home fire in Brazil",
+      "summary_en": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire… A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 55,
+      "importance_score": 50,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.620×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 2; age: 8.3h."
+        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.260×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 2; age: 23.3h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-          "published_at": "2026-12-26T13:13:59+00:00",
+          "source_id": "guardian_world",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+          "published_at": "2026-12-26T05:27:33+00:00",
           "published_precision": "second",
-          "publisher_group": "aljazeera"
+          "publisher_group": "guardian"
         },
         {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-          "published_at": "2026-12-26T18:17:40+00:00",
+          "source_id": "bbc_world",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T12:10:29+00:00",
           "published_precision": "second",
-          "publisher_group": "france24"
+          "publisher_group": "bbc"
         }
       ]
     },
     {
-      "id": "evt-8c92dc1152556e40654500e6593f7f27ae4b7b8d8dd8ba14878616385aea8a6d",
-      "title_en": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "summary_en": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+      "id": "evt-6eb209133ee03563f7ddca5a2705bdee613e5cc095b285e2b38ffc2e52ae984f",
+      "title_en": "Israel releases footage of deadly airstrike in southern Syria",
+      "summary_en": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
       "importance_score": 50,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.983×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.3h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-          "published_at": "2026-12-26T21:11:33+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
-      "id": "evt-9a79fa5662395947d1acfb9ec360f3ac27c1afe4205811da97126ed930ef3604",
-      "title_en": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "summary_en": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-      "category": "politics_security",
-      "region": "asia_pacific",
-      "sports_tags": [],
-      "importance_score": 50,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.960×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.966×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -81,10 +56,110 @@
         {
           "source_id": "aljazeera",
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-          "published_at": "2026-12-26T20:47:28+00:00",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+          "published_at": "2026-12-27T04:11:01+00:00",
           "published_precision": "second",
           "publisher_group": "aljazeera"
+        }
+      ]
+    },
+    {
+      "id": "evt-0d2b6c47739a468e6ee88936fe9abd85564c80a9e831ceab8b1899c690c92afb",
+      "title_en": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "summary_en": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "category": "economy_business",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.761×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 4.7h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "bbc_world",
+          "publisher": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T00:03:03+00:00",
+          "published_precision": "second",
+          "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-571ab23d7fe2755ddd01bc7825514820e2f3f0c043427803e79099297c42f182",
+      "title_en": "'At least 22': Analysis tracks wave of US military aircraft near Cuba",
+      "summary_en": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday.",
+      "category": "politics_security",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.889×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 2.0h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "cgtn_world",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-27/-At-least-22-Analysis-tracks-wave-of-US-military-aircraft-near-Cuba-1Td1MlcmeR2/p.html",
+          "published_at": "2026-12-27T02:45:21+00:00",
+          "published_precision": "second",
+          "publisher_group": "cgtn"
+        }
+      ]
+    },
+    {
+      "id": "evt-715131834153f744ac771214ec694c1a29d666e4a7ee7a930f8d0e74e906b8bd",
+      "title_en": "Denmark, Greenland to establish new Arctic ranger unit",
+      "summary_en": "Denmark and Greenland have agreed to establish a new ranger unit to strengthen local defense and emergency preparedness in the Arctic territory, the Danish Ministry of Defense said on Saturday.",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 48,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.885×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 2.1h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "cgtn_world",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/2026-12-27/Denmark-Greenland-to-establish-new-Arctic-ranger-unit-1TcZQ9UB3XO/p.html",
+          "published_at": "2026-12-27T02:40:00+00:00",
+          "published_precision": "second",
+          "publisher_group": "cgtn"
+        }
+      ]
+    },
+    {
+      "id": "evt-abdebbf070e208066de50dc76b49b387c60cef0a9cd764e8c08dd910bee5d4bd",
+      "title_en": "Three people die in ICE custody in December, marking grim record",
+      "summary_en": "Total of 33 deaths from 1 January to 26 December makes 2026 deadliest year on record in US immigration detention Three people died in US immigration custody in the space of four days in December, making 2026 the deadliest year in US immigration detention on record. Two men, Wilmer Omar Rivera Yáñez and Ricardo Rojas…",
+      "category": "technology_science",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 47,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.705×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 6.0h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+          "published_at": "2026-12-26T22:44:23+00:00",
+          "published_precision": "second",
+          "publisher_group": "guardian"
         }
       ]
     },
@@ -95,10 +170,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 49,
+      "importance_score": 44,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.823×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 3.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.541×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 10.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -114,52 +189,52 @@
       ]
     },
     {
-      "id": "evt-a65719c8cbe8f47d4cbd49df77b1ac7aa602dc69d82b36363ad603cb686c3818",
-      "title_en": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
-      "summary_en": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings were in place on Saturday in areas…",
+      "id": "evt-5b19afb6ec28a340a830c9390a06b60ce5105468249296994108b1ce0a06d69d",
+      "title_en": "Who are Manchester United’s top five January transfer window targets?",
+      "summary_en": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
       "category": "society_health_environment",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 48,
+      "importance_score": 44,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.764×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.689×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 6.5h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "guardian_world",
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-          "published_at": "2026-12-26T16:50:08+00:00",
+          "source_id": "aljazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+          "published_at": "2026-12-26T22:19:57+00:00",
           "published_precision": "second",
-          "publisher_group": "guardian"
+          "publisher_group": "aljazeera"
         }
       ]
     },
     {
-      "id": "evt-b79355fb11322d10c39ce2b30cfcb384ecc81377f49398644e2ca19e274f19c7",
-      "title_en": "Watch: Are Boxing Day sales as popular as they used to be?",
-      "summary_en": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-      "category": "economy_business",
+      "id": "evt-8c92dc1152556e40654500e6593f7f27ae4b7b8d8dd8ba14878616385aea8a6d",
+      "title_en": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "summary_en": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
+      "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 48,
+      "importance_score": 43,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.761×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.645×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 7.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "bbc_business",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:45:35+00:00",
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+          "published_at": "2026-12-26T21:11:33+00:00",
           "published_precision": "second",
-          "publisher_group": "bbc"
+          "publisher_group": "france24"
         }
       ]
     },
@@ -170,10 +245,10 @@
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 48,
+      "importance_score": 42,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.896×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.588×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 9.2h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -189,41 +264,16 @@
       ]
     },
     {
-      "id": "evt-22767ba9a8993304b7bc4cba96e235e50e55055501824cd9088b6ba5b90175f3",
-      "title_en": "If AI is so good, why is no one using it? | Eduardo Porter",
-      "summary_en": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere…",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 45,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.612×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 8.5h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "guardian_business",
-          "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-          "published_at": "2026-12-26T13:00:23+00:00",
-          "published_precision": "second",
-          "publisher_group": "guardian"
-        }
-      ]
-    },
-    {
       "id": "evt-f9c1be62bb9c45c6c9ebbddb745385a7800321d60f1fd708924b94631e1f12d6",
       "title_en": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
       "summary_en": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
       "category": "society_health_environment",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 44,
+      "importance_score": 40,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.578×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 9.5h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.379×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 16.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -245,10 +295,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 40,
+      "importance_score": 38,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.387×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 16.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.254×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 23.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -264,66 +314,16 @@
       ]
     },
     {
-      "id": "evt-adc0828e249db54a772df4783018f22dcba34ac631c23681ecc4a2cfcc09f593",
-      "title_en": "1 killed in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
-      "summary_en": "1 killed in Saudi airstrikes on Yemen's Ras Issa port: Houthi media",
+      "id": "evt-c00b7d6df8e683ac1b9e27c39e69377cd9cdf441fcdbc3936c08b544d73656c6",
+      "title_en": "Yemen: Women forced into roadside births amid funding cuts",
+      "summary_en": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence.",
       "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 37,
+      "importance_score": 35,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.301×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 20.8h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_world",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-26/1-killed-in-Saudi-airstrikes-on-Yemen-s-Ras-Issa-port-Houthi-media-1TbewqSe424/p.html",
-          "published_at": "2026-12-26T00:41:06+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-b5a88594cc92c3c51f7fab17331f1989b7ba56a9ad470e6fceb7e49c33dd7206",
-      "title_en": "Suspected AI hack compromises data of 860,000 travelers to South Korea",
-      "summary_en": "Suspected AI hack compromises data of 860,000 travelers to South Korea",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 37,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.313×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 20.1h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_world",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-26/Suspected-AI-hack-compromises-data-of-860-000-travelers-to-South-Korea-1Tbj0N6w68U/p.html",
-          "published_at": "2026-12-26T01:24:38+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-04a26f442fb754b078a7c7446dc2e5ee1a2542c026c734a4ca282886ae62bdcf",
-      "title_en": "Christmas in Gaza: Wishes of peace and justice for all",
-      "summary_en": "At the Church of the Holy Family in the Old City of Gaza, Palestinians gathered to celebrate Christmas Eve mass on Thursday under difficult humanitarian conditions, carrying wishes for peace and for their children to be able to live in safety and security.",
-      "category": "politics_security",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 36,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.144×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 33.5h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.095×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 40.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -331,35 +331,10 @@
         {
           "source_id": "un_news",
           "publisher": "UN News",
-          "url": "https://news.un.org/feed/view/en/story/2026/12/1169074",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169056",
           "published_at": "2026-12-25T12:00:00+00:00",
           "published_precision": "second",
           "publisher_group": "un_news"
-        }
-      ]
-    },
-    {
-      "id": "evt-8fc967a536e122c5e94773be1d6d25791ee7d1d1f78daf579f18b7f1fccd3b5c",
-      "title_en": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "summary_en": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a…",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 35,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.097×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 40.4h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "nasa_news",
-          "publisher": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-          "published_at": "2026-12-25T05:05:00+00:00",
-          "published_precision": "second",
-          "publisher_group": "nasa_news"
         }
       ]
     }
@@ -415,10 +390,10 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
-    "bbc_world: entry https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_world: entry https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_world: entry https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_world: entry https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -462,6 +437,10 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -473,10 +452,12 @@
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -485,7 +466,7 @@
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cwe9kxpgz2kpo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c39w9l4v1p9ro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/sounds/play/w3ct978r?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/sounds/play/w3ct978q?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -513,11 +494,8 @@
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/24/best-of-2026-the-incredible-science-of-the-sleeping-brain-podcast rejected: stale publication date",
@@ -554,6 +532,7 @@
     "guardian_business: entry https://www.theguardian.com/business/2026/apr/24/pet-memorial-jewelry-small-business rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/money/us-money-blog/2014/aug/14/relationships-finances-bullying-abuse-dependent-equality rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/news/2026/jan/22/gullah-geechee-georgia-development-referendum rejected: stale publication date",
+    "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital rejected: stale publication date",
@@ -571,72 +550,78 @@
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/Chinese-FM-holds-phone-talks-with-EU-foreign-policy-chief-1T5A2RbZC48/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/Catch-a-glimpse-of-ancient-Chinese-wisdom-for-Winter-Solstice-1T5170JDI64/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Shanghai-to-offer-AI-startups-monthly-token-subsidies-1T6GcqSVOso/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-Belarus-agree-to-push-forward-bilateral-security-cooperation-1T7SX4E1FbW/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/China-s-super-microscope-starts-operation-opens-to-global-users-1T76QmOtQYM/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Fields-Medalist-Wang-Hong-wins-another-major-math-prize-1T6ZtbvAk24/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Authority-Breakthroughs-made-in-China-s-transport-sector-in-2026-1T6VY0rRroY/p.html rejected: stale publication date",
-    "cgtn_china: entry https://newsus.cgtn.com/news/2026-12-24/China-s-space-exploration-highlights-in-2026-1T7Rb4QmwuI/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-21/China-Central-Asian-countries-vow-deeper-cooperation-at-FMs-meeting-1T3UrVtRYeA/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Pakistani-astronaut-makes-first-public-appearance-after-space-return-1T73CMpRT56/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-21/How-China-is-working-to-shape-a-more-inclusive-world-order-1T3B3RZ4eac/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-honors-outstanding-skilled-professionals-1T7SCSDETyU/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Reaching-for-the-Stars-1T6r6aJoMuI/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Xi-calls-for-ensuring-retired-officials-lead-happy-productive-lives-1T6EecfeOnC/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Traveling-halfway-across-the-globe-to-China-to-meet-this-viral-cat--1T6rLDriGBy/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/A-Pakistani-astronaut-s-historic-journey-to-China-s-space-station-1T6tFVdpBRK/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/How-China-puts-governance-performance-to-the-test-1T79EY4Gfwk/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Past-to-present-why-they-stand-with-the-CPC-1T7c6W0Tylq/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/A-Grain-of-Jiuqu-Ancient-Secrets-of-Chinese-Fermentation-1T6temx0WBi/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Tech-Review-2026-China-s-breakthroughs-in-basic-science-1T6nuopvwli/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Premier-Li-to-attend-5th-Lancang-Mekong-Cooperation-Leaders-Meeting-1T6UH5fHGeY/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/Qiantang-River-tidal-trees-turn-to-ice-1T4LRFZZFBu/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-s-longest-undersea-highway-tunnel-makes-key-breakthrough-1T814sW1NZu/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/A-village-tour-at-a-Beijing-museum-1T6P0vsG2EU/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/China-s-Kuaizhou-1A-rocket-launches-new-satellites--1T4LsKu6Obu/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Mainland-Macao-s-success-illuminates-path-on-the-Taiwan-question--1T6LCdv0Kdi/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/5-missing-1-injured-in-chemical-factory-blast-in-N-China-s-Shanxi-1T7SGGlxehy/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/At-least-14-injured-in-Hong-Kong-minibus-accident-1T4LAaUTMtO/p.html rejected: stale publication date",
-    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/A-dazzling-journey-through-jewelry-Met-treasures-arrive-in-Shanghai-1T6UZ1y1gze/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/China-s-top-political-advisor-pays-official-goodwill-visit-to-Cambodia-1T6Dqo9HyTK/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/A-331-0-vote-Why-US-chip-curbs-could-backfire-1T6srKwv2Vy/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/DPRK-warns-Japan-s-military-buildup-raises-serious-regional-concerns-1T6rNhYKCTC/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Marvel-s-Avengers-Doomsday-logs-strong-opening-in-China-1T7YkntutUY/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Peru-opens-ports-to-Bolivia-to-ship-to-China-1T7YfrNcZck/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-Belarus-agree-to-push-forward-bilateral-security-cooperation-1T7SX4E1FbW/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Severe-weather-threatens-record-US-holiday-travel-1T7QPkwAhvq/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/How-China-puts-governance-performance-to-the-test-1T79EY4Gfwk/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Gaza-family-on-winter-hardship-Nothing-has-improved-at-all--1T7IFU2KqvC/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-22/Iran-vows-to-break-US-naval-blockade-in-Strait-of-Hormuz-1T4G2X9sQUg/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Premier-Li-to-attend-5th-Lancang-Mekong-Cooperation-Leaders-Meeting-1T6UH5fHGeY/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/Past-to-present-why-they-stand-with-the-CPC-1T7c6W0Tylq/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-23/Sahel-leaders-to-consider-third-year-roadmap-at-Ouagadougou-summit-1T6NmXjOiuQ/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Debate-intensifies-around-AI-usage-in-schools-1T7YjiKkV5C/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-22/Snowstorm-disrupts-Christmas-travel-cuts-power-in-Washington-1T4J3kg3s3K/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Cuba-on-guard-amid-reports-of-US-planning-potential-military-operation-1T7YbOQFBks/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-22/Security-Council-recommends-Pollard-as-caretaker-UN-secretary-general-1T4zvMDWTmM/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Exceptional-El-Ni-o-nears-peak-impacts-to-persist-into-2027-1T6SfjDU8Ew/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/-Unnecessary-and-ill-advised-US-allies-push-back-on-chip-controls-1T6rj6lbiTK/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-22/China-Algeria-partnership-boosts-industrial-growth-1T5vQervVja/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/G20-wraps-with-declaration-1T7YhRKwrBu/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Silicon-Valley-2026-a-year-of-technical-glitches--1T7Yd04BXJm/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/A-Pakistani-astronaut-s-historic-journey-to-China-s-space-station-1T6tFVdpBRK/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-23/US-orders-thousands-of-Somali-refugees-to-leave-or-face-deportation-1T6LdHiy304/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-22/Greenland-PM-confirms-preparations-for-possible-abduction-by-US-1T4FpZaEqGI/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Fields-Medalist-Wang-Hong-wins-another-major-math-prize-1T6ZtbvAk24/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/UN-General-Assembly-appoints-Pollard-as-caretaker-secretary-general-1T7ZSsSnh3q/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/Brazil-s-Rio-issues-highest-level-heat-alert-as-temperatures-soar-1T7XjwNiqBy/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Power-cuts-impact-coworking-spaces-in-Cuba-1T7YalzuT5e/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-23/Kenya-declares-end-of-Ebola-Bundibugyo-outbreak-1T6NYPysd3O/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-22/Israeli-strikes-kill-at-least-seven-in-Gaza-health-officials-say-1T4C67xryg0/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Astronauts-to-conduct-spacewalks-to-fix-broken-AC-unit-of-ISS-1T6uYeyg9oI/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Energy-security-a-key-topic-at-G20-1T7YgEhuDv2/p.html rejected: stale publication date",
-    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-24/Christmas-tree-set-ablaze-in-Beirut-amid-Hezbollah-protests-1T7YnGcxfmU/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/78-years-ago-today-7-Japanese-war-criminals-hanged-after-Tokyo-Trial-1T6Q9CLROa4/p.html rejected: stale publication date",
-    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Pakistani-astronaut-makes-first-public-appearance-after-space-return-1T73CMpRT56/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Top-legislature-to-advance-fair-competition-state-assets-rules-1T8LHCaerRe/p.html rejected: stale publication date",
+    "cgtn_china: entry https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/Brazil-apologizes-for-persecuting-9-Chinese-under-military-regime-1T6mXky7iY8/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/China-top-court-clarifies-cross-border-civil-commercial-dispute-rules-1T3CyzTZ1HG/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-urges-US-to-work-with-China-to-maintain-stable-trade-ties-1T8x7Oj4T1m/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-slams-Japanese-court-s-ruling-on-embassy-intrusion-case-1T8wJ6p5tg4/p.html rejected: stale publication date",
+    "cgtn_china: entry https://newsus.cgtn.com/news/2026-12-25/Welcome-to-China-s-North-Pole--1T9mDEOzpo4/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Chemical-plant-explosion-in-Shanxi-leaves-five-workers-missing-1T8wwJwkoso/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-US-agree-to-extend-Kuala-Lumpur-trade-agreement-to-July-2027-1T8f6BssnHW/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/El-Ni-o-a-warming-Himalaya-and-the-need-for-action-1T8I9jDsqyI/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/CGTN-poll-on-Japanese-court-s-ruling-on-Chinese-embassy-intrusion-case-1T8QrASJTtC/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/The-first-time-astronaut-Li-Jiaying-was-in-tears-in-space-1T7nKlcp0sw/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-lodges-dissatisfaction-over-Japan-s-verdict-for-embassy-intruder-1T8wmAteXwQ/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Growing-vegetables-catches-on-with-young-Chinese-1T89Qb0cwMw/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/A-look-inside-a-village-rocked-by-an-explosion-in-Shanxi-1T8A893LFgA/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-releases-2026-report-reviewing-US-compliance-with-WTO-rules-1T861XDfdsI/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/3-rescued-7-missing-after-boat-capsizes-in-China-s-Liaoning-1T8mBBYDA5i/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Altay-Where-ancient-skiing-heritage-meets-modern-winter-adventures-1T8znVfzg3e/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Under-the-full-moon-Wild-Tibetan-kiangs-roam-the-Changtang-Plateau-1T8NWc7UCis/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-hits-the-ice-and-snow-1T8lSBHIXTi/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-vows-to-play-constructive-role-in-restoring-Mideast-peace-1T8UI58GYXS/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Muhammad-Zeeshan-Ali-I-hope-to-return-to-Tiangong-1T7iGb492Zq/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-25/China-launches-new-group-of-remote-sensing-satellites-1T9zsOfAufm/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-Coast-Guard-rescues-4-Malaysian-sailors-in-waters-near-Huangyan-Dao-1T8UwqPO7Ac/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/China-moves-to-boost-private-participation-in-major-national-projects-1T6euPZcfTy/p.html rejected: stale publication date",
+    "cgtn_china: entry https://newsus.cgtn.com/news/2026-12-23/Why-Christmas-starts-in-April-in-China-s-Yiwu-1T6bVtVP0AM/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/How-China-keeps-the-world-s-largest-healthcare-system-working-1T8kXIxR528/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-23/China-s-radar-satellites-achieve-breakthrough-in-daily-monitoring-1T6DjqJ7rC8/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Chinese-business-community-opposes-US-export-controls-legislation-1T8Jm5JRwwU/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/Hot-Take-What-happens-when-robots-join-the-construction-crew--1T8mtYLC9KU/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-22/China-firmly-opposes-US-smearing-China-CPC--1T5aTwdkTa8/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/China-calls-for-collective-efforts-to-back-WTO-led-trading-system-1T8GI4rwkw0/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/CGTN-Poll-Review-2026-Why-the-world-needs-China-more-than-ever-1T8wC7sPJ6g/p.html rejected: stale publication date",
+    "cgtn_china: entry https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html rejected: stale publication date",
+    "cgtn_china: entry https://news.cgtn.com/news/2026-12-24/A-Length-of-Silk-The-Art-of-Ancient-Chinese-Dyeing-1T8nfFwPL32/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-25/Gaza-intl-force-to-begin-operations-within-3-months-Israeli-FM-says-1T9C7GljSda/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/news-1T6e3pxrXGg/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-23/Israel-PM-Eisenkot-arrives-in-the-U-S-to-meet-Trump-1T5KbS42DC0/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-US-agree-to-extend-Kuala-Lumpur-trade-agreement-to-July-2027-1T8f6BssnHW/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/Chinese-business-community-opposes-US-export-controls-legislation-1T8Jm5JRwwU/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/CGTN-Poll-Review-2026-Why-the-world-needs-China-more-than-ever-1T8wC7sPJ6g/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-urges-US-to-work-with-China-to-maintain-stable-trade-ties-1T8x7Oj4T1m/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/Muhammad-Zeeshan-Ali-I-hope-to-return-to-Tiangong-1T7iGb492Zq/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-25/Sahel-Confederation-eyes-economic-integration-1T8sM6or8is/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-calls-for-collective-efforts-to-back-WTO-led-trading-system-1T8GI4rwkw0/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-23/Coworking-spaces-offer-relief-amid-Cuba-s-energy-crisis-1T4iULwaC6A/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Brazil-apologizes-for-persecuting-9-Chinese-under-military-regime-1T6mXky7iY8/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-lodges-dissatisfaction-over-Japan-s-verdict-for-embassy-intruder-1T8wmAteXwQ/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-vows-to-play-constructive-role-in-restoring-Mideast-peace-1T8UI58GYXS/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-22/IMF-approves-new-2-billion-financing-deal-for-Senegal-1T57sR074hG/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/Can-US-restriction-on-chips-decide-the-AI-race--1T8IO6mIh56/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-24/Sudan-South-Sudan-agree-to-activate-cooperation-mechanisms-1T8xShMUezK/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Zelenskyy-Trump-discuss-holiday-ceasefire-prisoner-swap-1T6lj0Z6rvO/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-23/Trump-welcomes-Israeli-PM-Eisenkot-to-Mar-a-Lago-for-first-meeting-1T6b03QLDqM/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-25/Trump-says-US-to-review-military-action-against-Cuba-in-coming-weeks-1T9Fi7IEGoE/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-23/Why-thousands-of-fans-are-going-wild-for-China-s-amateur-football-1T4pbugjNeM/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsaf.cgtn.com/news/2026-12-24/2026-in-African-sport-Historic-milestones-triumphs-and-setbacks-1T79M8aoQCs/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/CGTN-poll-on-Japanese-court-s-ruling-on-Chinese-embassy-intrusion-case-1T8QrASJTtC/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/news-1T6lqEDWyxq/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Reaching-for-the-Stars-1T6r6aJoMuI/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-23/Why-Christmas-starts-in-April-in-China-s-Yiwu-1T6bVtVP0AM/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-23/Japan-s-defense-budget-to-hit-record-high-for-15th-year-reports-say-1T6hMSOgVnG/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-Coast-Guard-rescues-4-Malaysian-sailors-in-waters-near-Huangyan-Dao-1T8UwqPO7Ac/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/El-Ni-o-a-warming-Himalaya-and-the-need-for-action-1T8I9jDsqyI/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/news-1T841xvModG/p.html rejected: stale publication date",
+    "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-23/Catherine-Pollard-nominated-as-Caretaker-UN-Chief-1T5NgidYZoc/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-slams-Japanese-court-s-ruling-on-embassy-intrusion-case-1T8wJ6p5tg4/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/Expert-Eisenkot-s-push-to-reset-US-ties-faces-tests-from-Iran-to-Gaza-1T8F72L2rsI/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/news-1T8qxodObyo/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-24/China-releases-2026-report-reviewing-US-compliance-with-WTO-rules-1T861XDfdsI/p.html rejected: stale publication date",
     "nobel: entry https://www.nobelprize.org/prizes/chemistry/2026/press-release/ rejected: stale publication date",
     "nobel: entry https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/ rejected: stale publication date",
     "nobel: entry https://www.nobelprize.org/prizes/literature/2026/press-release/ rejected: stale publication date",
