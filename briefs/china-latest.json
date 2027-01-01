@@ -2,20 +2,20 @@
   "schema_version": 1,
   "edition": "china",
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T05:48:26+00:00",
+  "generated_at": "2027-01-01T14:39:55+00:00",
   "is_underfilled": true,
   "events": [
     {
-      "id": "evt-d2c6072ea8720f6146634dc025599d233db94dd03580143a1a01224b1d46cb6a",
-      "title_en": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-      "summary_en": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "id": "evt-6d22920f7d6518ec476ef0e727f607ccf278ba8f8fdb4fe11044b17756f189fb",
+      "title_en": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+      "summary_en": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang.",
       "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 45,
+      "importance_score": 47,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.706×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 6.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.848×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 2.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -23,35 +23,85 @@
         {
           "source_id": "aljazeera",
           "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-          "published_at": "2026-12-31T23:47:25+00:00",
+          "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+          "published_at": "2027-01-01T11:49:00+00:00",
           "published_precision": "second",
           "publisher_group": "aljazeera"
         }
       ]
     },
     {
-      "id": "evt-0439c459e26baa7ac59ac62922b21cf056e0176e860c0285a7d666d82b8c6603",
-      "title_en": "Why has the US banned Chinese cars?",
-      "summary_en": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "category": "other",
+      "id": "evt-e7d92dfcc12e63fb80d432b283a0c128ed5f408f55ff82ec7fcab50be1617f8a",
+      "title_en": "My job at a factory in China in the 1980s was bad. But I had what many today would envy | Lijia Zhang",
+      "summary_en": "New technologies – from electric vehicles to solar panels – have helped China’s economy boom. The country’s workers deserve a greater share of that wealth In 1980, the year I turned 16, my mother handed me an inheritance I had never asked for: her job at a state-owned factory in Nanjing that produced intercontinental…",
+      "category": "economy_business",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 41,
+      "importance_score": 45,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.432×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 14.5h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.606×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 8.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "bbc_business",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T15:16:36+00:00",
+          "source_id": "guardian_china",
+          "publisher": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2027/jan/01/china-factory-job-1980s-electric-vehicles-solar-panels",
+          "published_at": "2027-01-01T06:00:14+00:00",
           "published_precision": "second",
-          "publisher_group": "bbc"
+          "publisher_group": "guardian"
+        }
+      ]
+    },
+    {
+      "id": "evt-2b132e6eb3a6e5ba7b5e2ca9a09f9e931357f86c282ecbd98cd1a974e82975e7",
+      "title_en": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
+      "summary_en": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US legislation was \"extremely vile in nature\" and violated the principles of the World Trade Organization.",
+      "category": "politics_security",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 42,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.597×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 8.9h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+          "published_at": "2027-01-01T05:44:02+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
+        }
+      ]
+    },
+    {
+      "id": "evt-950203638bdf1753642e174dedb249e1e5c2f6a6f3083d827415c685c52391ea",
+      "title_en": "Fun, Everywhere | The wild side of China",
+      "summary_en": "Fun, Everywhere | The wild side of China",
+      "category": "other",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 40,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.499×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 12.0h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "cgtn_china",
+          "publisher": "CGTN",
+          "url": "https://news.cgtn.com/news/2027-01-01/Fun-Everywhere-The-wild-side-of-China-1Tk3CYhK7MA/p.html",
+          "published_at": "2027-01-01T02:38:28+00:00",
+          "published_precision": "second",
+          "publisher_group": "cgtn"
         }
       ]
     },
@@ -62,10 +112,10 @@
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 39,
+      "importance_score": 37,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.327×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 19.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.196×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 28.2h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -81,41 +131,16 @@
       ]
     },
     {
-      "id": "evt-fd89b1633c523f14665cc083ce65b44514b011e29bb48f492febaa4e4ea6836c",
-      "title_en": "Pakistan's first astronaut on his space memories and missions to come",
-      "summary_en": "Pakistan's first astronaut on his space memories and missions to come",
-      "category": "technology_science",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 39,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.417×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 15.2h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_china",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-31/Pakistan-s-first-astronaut-on-his-space-memories-and-missions-to-come-1Tkwyfmeady/p.html",
-          "published_at": "2026-12-31T14:39:06+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
       "id": "evt-035d63be4f3bfbbcfca84a95656f0b9ac7d9daa8fdd56304c93a7b0bd4229c18",
       "title_en": "Trump signs legislation to ban Chinese cars from US market",
       "summary_en": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 38,
+      "importance_score": 36,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.273×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 22.5h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.164×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 31.3h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -131,41 +156,16 @@
       ]
     },
     {
-      "id": "evt-cc9be6768ca2b703dd5bd59612ff2a6a423ddaa82ac7c08c462c6bb1478b99b1",
-      "title_en": "Trump signs bill banning Chinese car sales in US for 15 years",
-      "summary_en": "US President Donald Trump has signed legislation banning the sale of Chinese automobiles in the United States until at least 2042, the White House said Thursday, drawing strong criticism from Beijing.",
-      "category": "politics_security",
-      "region": "north_america",
-      "sports_tags": [],
-      "importance_score": 38,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.397×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 16.0h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/business/20261231-trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years",
-          "published_at": "2026-12-31T13:48:04+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
-        }
-      ]
-    },
-    {
-      "id": "evt-58dad25dd818e038eabebc4febf7e23f054718ab08ce8a97c135cbf15b47e83a",
-      "title_en": "China firmly opposes US ban on Chinese cars, says spokesperson",
-      "summary_en": "Chinese Foreign Ministry spokesperson Mao Ning said on Thursday that China strongly deplores and firmly opposes the US move to keep Chinese cars out of the US market.",
-      "category": "economy_business",
+      "id": "evt-fd89b1633c523f14665cc083ce65b44514b011e29bb48f492febaa4e4ea6836c",
+      "title_en": "Pakistan's first astronaut on his space memories and missions to come",
+      "summary_en": "Pakistan's first astronaut on his space memories and missions to come",
+      "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 37,
+      "importance_score": 35,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.328×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 19.3h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.250×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 24.0h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -173,8 +173,8 @@
         {
           "source_id": "cgtn_china",
           "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2026-12-31/China-firmly-opposes-US-ban-on-Chinese-cars-says-spokesperson-1TkdtPR3apO/p.html",
-          "published_at": "2026-12-31T10:31:09+00:00",
+          "url": "https://news.cgtn.com/news/2026-12-31/Pakistan-s-first-astronaut-on-his-space-memories-and-missions-to-come-1Tkwyfmeady/p.html",
+          "published_at": "2026-12-31T14:39:06+00:00",
           "published_precision": "second",
           "publisher_group": "cgtn"
         }
@@ -198,6 +198,11 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -213,7 +218,6 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -231,9 +235,10 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -250,6 +255,7 @@
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_china: entry https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -263,32 +269,33 @@
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026 rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/australia-news/audio/2026/dec/25/time-travel-is-possible-heres-how-full-story-podcast rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/30/space-arms-race-stopped-tension-judgment-reaction rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/can-you-solve-it-a-right-box-of-crackers rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/did-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/can-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/24/we-still-dont-know-what-ultra-processed-foods-really-are-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/22/the-space-telescopes-uncovering-the-secrets-of-dark-matter-and-dark-energy-video rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026 rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni rejected: stale publication date",
@@ -309,11 +316,8 @@
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-29/Chinese-FM-outlines-major-achievements-in-China-s-diplomacy-1TgWnUGXhuM/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-30/Don-t-Trust-Your-Eyes-Creators-in-the-Making-1Ti7pFoAvDi/p.html rejected: stale publication date",
     "cgtn_world: entry https://news.cgtn.com/news/2026-12-30/Houthis-say-35-dead-in-Saudi-airstrikes-on-Yemen-s-Red-Sea-port-city--1ThWYxNTgAg/p.html rejected: stale publication date",
     "cgtn_world: entry https://news.cgtn.com/news/2026-12-29/China-urges-US-to-immediately-stop-its-military-operation-against-Cuba-1TgJQ3x62WI/p.html rejected: stale publication date",
     "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-30/Cristiano-Ronaldo-urges-world-leaders-to-end-wars-1ThKPL0BvZ6/p.html rejected: stale publication date",
