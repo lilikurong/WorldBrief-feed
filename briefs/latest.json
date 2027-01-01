@@ -2,20 +2,20 @@
   "schema_version": 1,
   "edition": "world",
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T05:48:26+00:00",
+  "generated_at": "2027-01-01T14:39:55+00:00",
   "is_underfilled": false,
   "events": [
     {
-      "id": "evt-bd469fa7db1c03fb07fafb799343a0ab369ab415141956adeac6fc02615f5050",
-      "title_en": "Trump says US working to get stranded Americans out of Cuba",
-      "summary_en": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval… The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "id": "evt-167d16d0b078c5cc1388268d62fc177daced1f0630c534cf0505cb7e340d1d65",
+      "title_en": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+      "summary_en": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar,…",
       "category": "politics_security",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 57,
+      "importance_score": 52,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.500×0.25, freshness=0.582×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 2; age: 9.4h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.952×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.8h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -23,18 +23,135 @@
         {
           "source_id": "guardian_world",
           "publisher": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-          "published_at": "2026-12-31T20:27:00+00:00",
+          "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+          "published_at": "2027-01-01T13:49:01+00:00",
           "published_precision": "second",
           "publisher_group": "guardian"
-        },
+        }
+      ]
+    },
+    {
+      "id": "evt-3ed44ca1afbf98f12d93fef6330bcc530ac9a0d1083d021b0fd29151dc4d91ac",
+      "title_en": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "summary_en": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+      "category": "politics_security",
+      "region": "north_america",
+      "sports_tags": [],
+      "importance_score": 50,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.978×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.4h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "aljazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+          "published_at": "2027-01-01T14:16:47+00:00",
+          "published_precision": "second",
+          "publisher_group": "aljazeera"
+        }
+      ]
+    },
+    {
+      "id": "evt-49b6beb257c9e5d3f2b08c3ba72fd8201ffcbaaa2e0e5a193ec161bf4abb165c",
+      "title_en": "Just how dangerous is the theft of Google’s most advanced AI models?",
+      "summary_en": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
+      "category": "politics_security",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 50,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.994×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.1h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+          "published_at": "2027-01-01T14:33:31+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
+        }
+      ]
+    },
+    {
+      "id": "evt-98e26ea2d97fca7ac31722b8362e58b15c94f055f684583601902e72ba1e5bcf",
+      "title_en": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "summary_en": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "category": "society_health_environment",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 50,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.871×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 2.4h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
         {
           "source_id": "bbc_world",
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-31T21:46:27+00:00",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T12:16:53+00:00",
           "published_precision": "second",
           "publisher_group": "bbc"
+        }
+      ]
+    },
+    {
+      "id": "evt-d4e3af0943256dba1244fa9a012b8930f4e0d9d820d5da4471be5efbc7a535d6",
+      "title_en": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "summary_en": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+      "category": "politics_security",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 50,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.957×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 0.8h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "aljazeera",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+          "published_at": "2027-01-01T13:54:17+00:00",
+          "published_precision": "second",
+          "publisher_group": "aljazeera"
+        }
+      ]
+    },
+    {
+      "id": "evt-057f13574cc2201f7721c2c3bbc7346176e308e60f7c628a8fda0a5d8ab8596e",
+      "title_en": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+      "summary_en": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
+      "category": "politics_security",
+      "region": "global",
+      "sports_tags": [],
+      "importance_score": 49,
+      "score_reasons": [
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.939×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 1.1h."
+      ],
+      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
+      "is_breaking": false,
+      "sources": [
+        {
+          "source_id": "france24",
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+          "published_at": "2027-01-01T13:34:34+00:00",
+          "published_precision": "second",
+          "publisher_group": "france24"
         }
       ]
     },
@@ -45,10 +162,10 @@
       "category": "economy_business",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 52,
+      "importance_score": 44,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.950×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.9h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.570×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 9.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -70,10 +187,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 52,
+      "importance_score": 44,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.959×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.7h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.575×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 9.6h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -95,10 +212,10 @@
       "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 52,
+      "importance_score": 44,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.954×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.8h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.572×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 9.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -114,116 +231,16 @@
       ]
     },
     {
-      "id": "evt-5e1a603d40c08321979b2e62ff36bace9b87cf4123919e2ce5cbc3b7c8e8fcc1",
-      "title_en": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary_en": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "category": "politics_security",
-      "region": "north_america",
-      "sports_tags": [],
-      "importance_score": 51,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.910×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 1.6h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "bbc_business",
-          "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-01T04:10:27+00:00",
-          "published_precision": "second",
-          "publisher_group": "bbc"
-        }
-      ]
-    },
-    {
-      "id": "evt-620630bef237238f67aee131cd8bafbc3ab254e4d5e6372c8f951620a67ebdb4",
-      "title_en": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
-      "summary_en": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
-      "category": "other",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 50,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.955×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 0.8h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
-          "published_at": "2027-01-01T05:00:35+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
-      "id": "evt-f92507585be9daf00005df30c0da1daa0edb2a41ff08ac7b4dff0d042e5d6368",
-      "title_en": "Cuban president calls for unity, resilience in face of challenges",
-      "summary_en": "Cuban President Miguel Díaz-Canel on Thursday called for greater national unity in 2027. Cuba is entering 2027 amid a severe economic and energy crisis, compounded by Washington's tightening economic, commercial and financial restrictions.",
-      "category": "politics_security",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 47,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.807×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 3.7h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "cgtn_world",
-          "publisher": "CGTN",
-          "url": "https://news.cgtn.com/news/2027-01-01/Cuban-president-calls-for-unity-resilience-in-face-of-challenges-1TlhHBlHiSc/p.html",
-          "published_at": "2027-01-01T02:06:20+00:00",
-          "published_precision": "second",
-          "publisher_group": "cgtn"
-        }
-      ]
-    },
-    {
-      "id": "evt-96aac63df94ba61d0e38d0fe25bdd9e23029a78b149f61aa30070db07f9360c8",
-      "title_en": "European leaders address war, economic challenges in New Year messages",
-      "summary_en": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
-      "category": "politics_security",
-      "region": "europe",
-      "sports_tags": [],
-      "importance_score": 46,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.762×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 4.7h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "aljazeera",
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-          "published_at": "2027-01-01T01:05:39+00:00",
-          "published_precision": "second",
-          "publisher_group": "aljazeera"
-        }
-      ]
-    },
-    {
       "id": "evt-2102b0e31dfacdd67ac700ff9980e2be1dc1a2ce63fc63fd2bb947172e967068",
       "title_en": "2026 in natural disasters and climate change",
       "summary_en": "2026 in natural disasters and climate change",
       "category": "society_health_environment",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 45,
+      "importance_score": 39,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.747×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 5.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.448×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 13.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -239,27 +256,27 @@
       ]
     },
     {
-      "id": "evt-fd36e307c0b845a19d2d26fecc4fb3366f105b16cfea3ba7050843bb4aec67ea",
-      "title_en": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-      "summary_en": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv.",
-      "category": "politics_security",
+      "id": "evt-2bd4a1480a617a22d3a5d64d857fbdbba09d0460db76bcfc70ec6610ff0df0dd",
+      "title_en": "Brazil’s Lula on claims of Cuba drone threat: “That’s a lie”",
+      "summary_en": "Brazil’s Lula on claims of Cuba drone threat: “That’s a lie”",
+      "category": "other",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 43,
+      "importance_score": 39,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.632×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 8.0h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.448×0.20, authority=0.750×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 13.9h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
       "sources": [
         {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-          "published_at": "2026-12-31T21:51:20+00:00",
+          "source_id": "cgtn_world",
+          "publisher": "CGTN",
+          "url": "https://newsus.cgtn.com/news/2027-01-01/Brazil-s-Lula-on-claims-of-Cuba-drone-threat-That-s-a-lie--1TkP2ylidGw/p.html",
+          "published_at": "2027-01-01T00:45:49+00:00",
           "published_precision": "second",
-          "publisher_group": "france24"
+          "publisher_group": "cgtn"
         }
       ]
     },
@@ -270,10 +287,10 @@
       "category": "technology_science",
       "region": "global",
       "sports_tags": [],
-      "importance_score": 42,
+      "importance_score": 38,
       "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.477×0.20, authority=0.900×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 12.8h."
+        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.286×0.20, authority=0.900×0.15, preference=0.000×0.05.",
+        "Impact rule: general reporting; independent publisher groups: 1; age: 21.7h."
       ],
       "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
       "is_breaking": false,
@@ -289,35 +306,10 @@
         {
           "source_id": "bbc_science",
           "publisher": "BBC",
-          "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-31T21:00:00+00:00",
           "published_precision": "second",
           "publisher_group": "bbc"
-        }
-      ]
-    },
-    {
-      "id": "evt-7022e94aba0c24b09bc650c7ad25b3ada9000e0735dea24e7de82da84f37164e",
-      "title_en": "Puppy love: The dogs who made headlines in 2026",
-      "summary_en": "At the end of each year, we traditionally look back at the trials and triumphs of humankind. But what about man's best friend? How was 2026 for our four-legged companions? FRANCE 24's Solange Mougin looks back at some of the year's most heartwarming dog stories.",
-      "category": "society_health_environment",
-      "region": "global",
-      "sports_tags": [],
-      "importance_score": 39,
-      "score_reasons": [
-        "Weighted score: impact=0.550×0.35, coverage=0.000×0.25, freshness=0.422×0.20, authority=0.750×0.15, preference=0.000×0.05.",
-        "Impact rule: general reporting; independent publisher groups: 1; age: 14.9h."
-      ],
-      "importance_text_en": "Rule-based selection: recent coverage from a configured source; no exceptional global-impact criterion was established.",
-      "is_breaking": false,
-      "sources": [
-        {
-          "source_id": "france24",
-          "publisher": "France 24",
-          "url": "https://www.france24.com/en/video/20261231-puppy-love-the-dogs-who-made-headlines-in-2026",
-          "published_at": "2026-12-31T14:52:02+00:00",
-          "published_precision": "second",
-          "publisher_group": "france24"
         }
       ]
     }
@@ -339,6 +331,11 @@
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/mars-express/in-the-shadow-of-volcanic-giants rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/prodex-at-40-advancing-european-space-science rejected: stale publication date",
     "esa_space_science: entry https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-lays-the-foundation-for-its-best-ever-3d-map-of-the-universe rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_world: entry https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_business: entry https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -354,7 +351,6 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_business: entry https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -372,9 +368,10 @@
     "bbc_business: entry https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_business: entry https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_science: entry https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/c6qxx005l8xlo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
-    "bbc_science: entry https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -391,6 +388,7 @@
     "bbc_science: entry https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_science: entry https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
+    "bbc_china: entry https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss rejected: stale publication date",
@@ -404,32 +402,33 @@
     "bbc_china: entry https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh rejected: stale publication date",
     "guardian_world: entry https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026 rejected: stale publication date",
-    "guardian_world: entry https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/2026/dec/30/experts-warning-weight-loss-drugs-unregulated-online-sellers rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/australia-news/audio/2026/dec/25/time-travel-is-possible-heres-how-full-story-podcast rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/30/space-arms-race-stopped-tension-judgment-reaction rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/25/christmas-compulsory-cheer-science-forced-smile-festive-spirit rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/commentisfree/2026/dec/25/best-year-1986-discovery-human-yeast-cells-life-forms-genes rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/29/best-of-2026-can-red-light-masks-really-slow-ageing-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/22/best-of-2026-were-reading-less-and-its-making-us-stupid-podcast rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/audio/2026/dec/17/science-time-royal-institution-christmas-lectures-interstellar-podcast rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/21/can-you-solve-it-a-right-box-of-crackers rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/did-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/2026/dec/07/can-you-solve-it-this-biker-puzzle-is-a-ride rejected: stale publication date",
-    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/24/we-still-dont-know-what-ultra-processed-foods-really-are-video rejected: stale publication date",
     "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video rejected: stale publication date",
+    "guardian_science: entry https://www.theguardian.com/science/video/2026/dec/22/the-space-telescopes-uncovering-the-secrets-of-dark-matter-and-dark-energy-video rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026 rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas rejected: stale publication date",
+    "guardian_business: entry https://www.theguardian.com/media/2026/dec/30/gen-z-jobs-influencers-content-creators rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china rejected: stale publication date",
     "guardian_business: entry https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni rejected: stale publication date",
@@ -450,11 +449,8 @@
     "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips rejected: stale publication date",
     "guardian_china: entry https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network rejected: stale publication date",
-    "guardian_china: entry https://www.theguardian.com/business/2026/dec/22/us-bans-chinese-electric-cars-impacts rejected: stale publication date",
     "cgtn_china: entry https://news.cgtn.com/news/2026-12-29/Chinese-FM-outlines-major-achievements-in-China-s-diplomacy-1TgWnUGXhuM/p.html rejected: stale publication date",
+    "cgtn_world: entry https://news.cgtn.com/news/2026-12-30/Don-t-Trust-Your-Eyes-Creators-in-the-Making-1Ti7pFoAvDi/p.html rejected: stale publication date",
     "cgtn_world: entry https://news.cgtn.com/news/2026-12-30/Houthis-say-35-dead-in-Saudi-airstrikes-on-Yemen-s-Red-Sea-port-city--1ThWYxNTgAg/p.html rejected: stale publication date",
     "cgtn_world: entry https://news.cgtn.com/news/2026-12-29/China-urges-US-to-immediately-stop-its-military-operation-against-Cuba-1TgJQ3x62WI/p.html rejected: stale publication date",
     "cgtn_world: entry https://newsus.cgtn.com/news/2026-12-30/Cristiano-Ronaldo-urges-world-leaders-to-end-wars-1ThKPL0BvZ6/p.html rejected: stale publication date",
